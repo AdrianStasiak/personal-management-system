@@ -1,0 +1,1785 @@
+id,date,description,amount,type,account_id,category_id,target_account_id
+1,2024-07-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-100.36,expenses,1,1
+2,2024-07-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-24.1,expenses,1,1
+3,2024-07-03,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-10.2,expenses,1,1
+4,2024-07-03,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-25.77,expenses,1,1
+11,2024-07-01,Rella                    Czeladz      PL,-209,expenses,1,1
+12,2024-07-01,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-32.16,expenses,1,1
+13,2024-07-01,ZABKA Z6382 K.1          BEDZIN       PL,-11.6,expenses,1,1
+14,2024-07-01,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-15.06,expenses,1,1
+15,2024-06-30,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-20.2,expenses,1,1
+16,2024-06-30,Spotify P2D5EE1D57       Stockholm    SE,-23.99,expenses,1,2
+17,2024-06-30,ZABKA ZC070 K.1          BEDZIN       PL,-2.7,expenses,1,1
+18,2024-06-30,ZABKA Z6382 K.1          BEDZIN       PL,-25.08,expenses,1,1
+19,2024-06-29,JMP S.A. BIEDRONKA 283   PORAJ        PL,-73.94,expenses,1,1
+20,2024-06-29,JMP S.A. BIEDRONKA 283   PORAJ        PL,-33.9,expenses,1,1
+21,2024-06-28,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-18.98,expenses,1,1
+22,2024-06-28,ZABKA Z9358 K.1          PORAJ        PL,-16.3,expenses,1,1
+23,2024-06-27,Rella                    Czeladz      PL,-23.97,expenses,1,1
+24,2024-06-27,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-10.07,expenses,1,1
+25,2024-06-27,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-11.17,expenses,1,1
+26,2024-06-26,Policja mandat karny     Piekary SlaskPL,-200,expenses,1,4
+27,2024-06-26,AUTO EKO GAZ Sp.J.       Czeladz      PL,-100.54,expenses,1,1
+28,2024-06-26,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-50.07,expenses,1,1
+29,2024-06-26,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-16.14,expenses,1,1
+30,2024-06-25,EURO SKLEP               BEDZIN       PL,-13.37,expenses,1,1
+31,2024-06-24,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-12.2,expenses,1,1
+32,2024-06-24,EURO SKLEP               BEDZIN       PL,-44.32,expenses,1,1
+33,2024-06-24,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-14.64,expenses,1,1
+34,2024-06-23,Stacja Paliw ALF         Kozieglowy   PL,-30.35,expenses,1,4
+35,2024-06-23,AUTO EKO GAZ Sp.J.       Czeladz      PL,-46.93,expenses,1,1
+36,2024-06-23,P. W. PAWEL THIEL        BYTOM        PL,-11,expenses,1,4
+37,2024-06-23,ZABKA Z9358 K.1          PORAJ        PL,-149.94,expenses,1,1
+38,2024-06-22,PPUH GASTRONOM           Zytna        PL,-10,expenses,1,1
+39,2024-06-22,PPUH GASTRONOM           Zytna        PL,-26,expenses,1,1
+40,2024-06-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-28.74,expenses,1,1
+41,2024-06-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-37.44,expenses,1,1
+42,2024-06-21,Star Kebab Wojkowice     Wojkowice    PL,-26,expenses,1,1
+43,2024-06-21,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-21.87,expenses,1,1
+44,2024-06-20,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-9.38,expenses,1,1
+45,2024-06-20,ZABKA Z6382 K.1          BEDZIN       PL,-13,expenses,1,1
+46,2024-06-19,Delikatesy w CH Agora    Bytom        PL,-8.89,expenses,1,1
+47,2024-06-19,Rella                    Czeladz      PL,-115.76,expenses,1,1
+48,2024-06-19,AUTO EKO GAZ Sp.J.       Czeladz      PL,-100.1,expenses,1,1
+49,2024-06-19,3016 DEALZ BYTOM         BYTOM        PL,-2,expenses,1,1
+50,2024-06-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-15.97,expenses,1,1
+51,2024-06-19,RATA KAPITAŁOWA KOMFORT,-87.25,expenses,1,5
+52,2024-06-19,KOMFORT  RATA ODSETKOWA,-19.2,expenses,1,5
+53,2024-06-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-45.99,expenses,1,1
+54,2024-06-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-30.22,expenses,1,1
+55,2024-06-17,WERA MAGDALENA BI61438   Dabrowa GorniPL,-28,expenses,1,4
+56,2024-06-17,AUTO EKO GAZ Sp.J.       Czeladz      PL,-139.87,expenses,1,1
+57,2024-06-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-56.38,expenses,1,1
+58,2024-06-16,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-12.7,expenses,1,1
+59,2024-06-16,EURO SKLEP               BEDZIN       PL,-99.34,expenses,1,1
+60,2024-06-16,EURO SKLEP               BEDZIN       PL,-60.29,expenses,1,1
+61,2024-06-15,WAFELEK SUPERMARKET 26   PORAJ        PL,-22.44,expenses,1,4
+62,2024-06-14,SPŁATA-0101865644 PAN STASIAK ADRIAN,3500,expenses,1,6
+63,2024-06-14,JMP S.A. BIEDRONKA 283   PORAJ        PL,-36.28,expenses,1,1
+64,2024-06-13,EC*mPay aplikacja        Warszawa     PL,-12,expenses,1,4
+65,2024-06-13,GRYFNO PIEKARNIA         PIEKARY SLASKPL,-6.3,expenses,1,1
+66,2024-06-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-20.98,expenses,1,1
+67,2024-06-13,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-17.13,expenses,1,1
+68,2024-06-12,SPŁATA-0101865644 PAN STASIAK ADRIAN,2500,expenses,1,6
+69,2024-06-12,EC*mPay aplikacja        Warszawa     PL,-12,expenses,1,4
+70,2024-06-12,GRYFNO PIEKARNIA         PIEKARY SLASKPL,-6.3,expenses,1,1
+71,2024-06-12,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-40.35,expenses,1,1
+72,2024-06-12,APTEKA GRODZIECKA        BEDZIN       PL,-8.99,expenses,1,7
+73,2024-06-12,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-9.66,expenses,1,1
+74,2024-06-11,EC*mPay aplikacja        Warszawa     PL,-12,expenses,1,4
+75,2024-06-11,GRYFNO PIEKARNIA         PIEKARY SLASKPL,-3.3,expenses,1,1
+76,2024-06-11,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-41.08,expenses,1,1
+77,2024-06-10,EC*mPay aplikacja        Warszawa     PL,-12,expenses,1,4
+78,2024-06-10,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-90.8,expenses,1,1
+79,2024-06-10,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-22.97,expenses,1,1
+80,2024-06-09,EC*mPay aplikacja        Warszawa     PL,-6,expenses,1,4
+81,2024-06-09,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-18.73,expenses,1,1
+82,2024-06-09,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-10.2,expenses,1,1
+83,2024-06-09,EURO SKLEP               BEDZIN       PL,-33.26,expenses,1,1
+84,2024-06-09,ZABKA Z4089 K.1          PIEKARY SLASKPL,-7.2,expenses,1,1
+85,2024-06-08,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-34.6,expenses,1,1
+86,2024-06-07,EC*mPay aplikacja        Warszawa     PL,-12,expenses,1,4
+87,2024-06-07,PAULINA FREJOWSKA PAN    Bedzin       PL,-28,expenses,1,1
+88,2024-06-07,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-89.01,expenses,1,1
+89,2024-06-07,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-23.31,expenses,1,1
+90,2024-06-06,EC*mPay aplikacja        Warszawa     PL,-12,expenses,1,4
+91,2024-06-06,Amazon.pl*HJ9DK35U4      AMAZON.PL    LU,-182.04,expenses,1,8
+92,2024-06-06,ZABKA ZC070 K.1          BEDZIN       PL,-13.98,expenses,1,1
+93,2024-06-06,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-10.83,expenses,1,1
+94,2024-06-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-49.34,expenses,1,1
+95,2024-06-04,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-15.96,expenses,1,1
+96,2024-06-04,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-31.37,expenses,1,1
+97,2024-06-03,AUTO EKO GAZ Sp.J.       Czeladz      PL,-78.2,expenses,1,1
+98,2024-06-03,Rella                    Czeladz      PL,-20.27,expenses,1,1
+99,2024-06-03,Rella                    Czeladz      PL,-350,expenses,1,1
+100,2024-06-02,Karczma U Starego Cisz   Zakopane     PL,-35,expenses,1,1
+101,2024-06-02,CIRCLE K NOWY TARG       NOWY TARG    PL,-88.41,expenses,1,3
+102,2024-06-02,BP-JASNOGORSKA 319       MODLNICA     PL,-37.15,expenses,1,3
+103,2024-06-02,ZABKA Z9358 K.1          PORAJ        PL,-13.68,expenses,1,1
+104,2024-06-01,PTTK NA HALI ORNAK       KOSCIELISKO  PL,-45,expenses,1,2
+105,2024-05-31,MARKET LEWIATAN          MURZASICHLE  PL,-43.65,expenses,1,1
+106,2024-05-31,MARKET LEWIATAN          MURZASICHLE  PL,-99.45,expenses,1,1
+107,2024-05-30,PRZENOSNA        93573   Murzasichle  PL,-70,expenses,1,1
+108,2024-05-30,SPOTIFY                  STOCKHOLM    SE,-23.99,expenses,1,2
+109,2024-05-29,eobuwie.com.pl           Zielona Gora PL,2349.94,expenses,1,10
+110,2024-05-28,G&J Sp.Cywilna   53631   Sosnowiec,ParPL,-18,expenses,1,4
+111,2024-05-28,Rella                    Czeladz      PL,-200.45,expenses,1,1
+112,2024-05-28,PL PH CZELADZ            Czeladz      PL,-20.98,expenses,1,1
+113,2024-05-28,Rella                    Czeladz      PL,-10.27,expenses,1,1
+114,2024-05-28,AUTO EKO GAZ Sp.J.       Czeladz      PL,-60.19,expenses,1,1
+115,2024-05-28,AUTO EKO GAZ Sp.J.       Czeladz      PL,-88.69,expenses,1,1
+116,2024-05-28,SONAR                    CZELADZ      PL,-20,expenses,1,4
+117,2024-05-28,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-145.99,expenses,1,1
+118,2024-05-27,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-43.82,expenses,1,1
+119,2024-05-27,EURO SKLEP               BEDZIN       PL,-3.39,expenses,1,1
+120,2024-05-27,ZABKA Z6382 K.1          BEDZIN       PL,-31.09,expenses,1,1
+121,2024-05-27,ZABKA Z6382 K.1          BEDZIN       PL,-1.4,expenses,1,1
+122,2024-05-26,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-4.2,expenses,1,1
+123,2024-05-26,EURO SKLEP               BEDZIN       PL,-23.19,expenses,1,1
+124,2024-05-24,MARLENA LABEDZKA 13826   Wojkowice    PL,-42,expenses,1,4
+125,2024-05-24,AUTO EKO GAZ Sp.J.       Czeladz      PL,-106.65,expenses,1,1
+126,2024-05-24,MARKET OBI 064           CZELADZ      PL,-73.99,expenses,1,9
+127,2024-05-23,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-4.2,expenses,1,1
+128,2024-05-23,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-29.4,expenses,1,1
+129,2024-05-23,CRV*DINO PIEKARY SLASK   DUBLIN       IE,-29.45,expenses,1,1
+130,2024-05-23,CRV*Browar Bernardynsk   DUBLIN       IE,-12,expenses,1,1
+131,2024-05-23,CRV*Browar Bernardynsk   DUBLIN       IE,-12,expenses,1,1
+132,2024-05-23,CENTRUM STOMAT. ESTETI   DAB. GORNICZAPL,-300,expenses,1,7
+133,2024-05-21,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-110.18,expenses,1,1
+134,2024-05-20,CRV*ZIARENKO BOGUSLAW    DUBLIN       IE,-4.1,expenses,1,1
+135,2024-05-19,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-23.5,expenses,1,1
+136,2024-05-19,CRV*ZABKA ZB198 K.1 BE   DUBLIN       IE,-5.69,expenses,1,1
+137,2024-05-18,AUTO EKO GAZ Sp.J.       Czeladz      PL,-102.26,expenses,1,1
+138,2024-05-18,MYJNIA                   WOJKOWICE    PL,-10,expenses,1,3
+139,2024-05-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-98.51,expenses,1,1
+140,2024-05-17,CRV*ZIARENKO BOGUSLAW    DUBLIN       IE,-8.4,expenses,1,1
+141,2024-05-17,RATA KAPITAŁOWA KOMFORT,-85.93,expenses,1,5
+142,2024-05-17,KOMFORT  RATA ODSETKOWA,-20.52,expenses,1,5
+143,2024-05-15,CRV*APTEKA GRODZIECKA    DUBLIN       IE,-10.55,expenses,1,7
+144,2024-05-15,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-46,expenses,1,1
+145,2024-05-14,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-17,expenses,1,1
+146,2024-05-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-10.04,expenses,1,1
+147,2024-05-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-22.79,expenses,1,1
+148,2024-05-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-36.83,expenses,1,1
+149,2024-05-12,MCDONALDS 487 MOP ALEK   AleksandrowicPL,-18,expenses,1,1
+150,2024-05-12,MCDONALDS 487 MOP ALEK   AleksandrowicPL,-31.4,expenses,1,1
+151,2024-05-12,ZABKA Z4089 K.1          PIEKARY SLASKPL,-16.78,expenses,1,1
+152,2024-05-12,SPŁATA-0101865644 PAN STASIAK ADRIAN,3200.13,expenses,1,6
+153,2024-05-11,GROSZEK                  BUKOWINA TATRPL,-22.37,expenses,1,1
+154,2024-05-11,GROSZEK                  BUKOWINA TATRPL,-134.04,expenses,1,1
+155,2024-05-11,BTG SP.Z O.O             Bukowina TatrPL,-56,expenses,1,4
+156,2024-05-10,PTTK NA HALI ORNAK       KOSCIELISKO  PL,-24,expenses,1,2
+157,2024-05-09,PEPCO 110051 WOJKOWICE   WOJKOWICE    PL,-84.99,expenses,1,10
+158,2024-05-09,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-8.46,expenses,1,1
+159,2024-05-09,ZABKA Z6382 K.1          BEDZIN       PL,-11,expenses,1,1
+160,2024-05-08,LIDL BEDZIN              Bedzin       PL,-72.63,expenses,1,1
+161,2024-05-08,Rella                    Czeladz      PL,-59,expenses,1,1
+162,2024-05-08,ZABKA ZC070 K.1          BEDZIN       PL,-2.5,expenses,1,1
+163,2024-05-07,DECATHLON KATOWICE 01    Katowice     PL,-60,expenses,1,10
+164,2024-05-07,eobuwie.com.pl           Zielona Gora PL,-2749.93,expenses,1,10
+165,2024-05-07,A334 Czeladz             Czeladz      PL,-90.89,expenses,1,1
+166,2024-05-07,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-71.99,expenses,1,1
+167,2024-05-06,Rella                    Czeladz      PL,-87,expenses,1,1
+168,2024-05-06,AUCHAN POLSKA SP. Z O.   Katowice     PL,-24.35,expenses,1,1
+169,2024-05-06,CRV*AUTO EKO GAZ Sp.J.   DUBLIN       IE,-105.18,expenses,1,3
+170,2024-05-06,ZABKA ZC070 K.1          BEDZIN       PL,-8.99,expenses,1,1
+171,2024-05-05,PUNKT SEZONOWY PLAZA M   Bedzin       PL,-14,expenses,1,1
+172,2024-05-05,CRV*ZABKA ZC070 K.1 BE   DUBLIN       IE,-5.69,expenses,1,1
+173,2024-05-05,ZABKA ZC233 K.1          BEDZIN       PL,-13.9,expenses,1,1
+174,2024-05-04,PEPCO 1553 BEDZIN 1      BEDZIN       PL,-22,expenses,1,10
+175,2024-05-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-39.64,expenses,1,1
+176,2024-05-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-36.66,expenses,1,1
+177,2024-05-04,PIEKARNIA CUK.BETHLEHE   USTRON       PL,-13,expenses,1,1
+178,2024-05-04,ZABKA Z4172 K.2          USTRON       PL,-3.98,expenses,1,1
+179,2024-05-04,KAUFLAND                 Bedzin       PL,-11.67,expenses,1,1
+180,2024-05-03,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-5.6,expenses,1,1
+181,2024-05-03,CRV*MYJNIA WOJKOWICE P   DUBLIN       IE,-10,expenses,1,3
+182,2024-05-03,CRV*MYJNIA WOJKOWICE P   DUBLIN       IE,-2,expenses,1,3
+183,2024-05-03,CRV*MYJNIA WOJKOWICE P   DUBLIN       IE,-10,expenses,1,3
+184,2024-05-03,CRV*MYJNIA WOJKOWICE P   DUBLIN       IE,-5,expenses,1,3
+185,2024-05-03,CRV*MYJNIA WOJKOWICE P   DUBLIN       IE,-2,expenses,1,3
+186,2024-05-03,CRV*MYJNIA WOJKOWICE P   DUBLIN       IE,-5,expenses,1,3
+187,2024-05-02,EC*mPay aplikacja        Warszawa     PL,-2,expenses,1,4
+188,2024-05-02,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-11.2,expenses,1,1
+189,2024-05-02,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-5.6,expenses,1,1
+190,2024-05-02,CRV*AUTO EKO GAZ Sp.J.   DUBLIN       IE,-101.67,expenses,1,3
+191,2024-05-02,CRV*Rella Czeladz POL    DUBLIN       IE,-342.87,expenses,1,1
+192,2024-05-02,CRV*MEDIA MARKT P301 K   DUBLIN       IE,-120,expenses,1,8
+193,2024-05-02,CRV*JMDIF SP.Z.O.O. HE   DUBLIN       IE,-135.15,expenses,1,2
+194,2024-05-02,CRV*Rella Czeladz POL    DUBLIN       IE,-65.49,expenses,1,1
+195,2024-05-02,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-17.66,expenses,1,1
+196,2024-05-01,PUNKT SEZONOWY PLAZA M   Bedzin       PL,-14,expenses,1,1
+197,2024-05-01,ZABKA ZC233 K.1          BEDZIN       PL,-10.19,expenses,1,1
+198,2024-04-30,SPOTIFY                  STOCKHOLM    SE,-23.99,expenses,1,2
+199,2024-04-30,EURO NET SP Z O O        BYTOM        PL,-129.99,expenses,1,8
+200,2024-04-30,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-29.85,expenses,1,1
+201,2024-04-30,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-15.39,expenses,1,1
+202,2024-04-30,EURO SKLEP               BEDZIN       PL,-1.69,expenses,1,1
+203,2024-04-29,DECATHLON SOSNOWIEC 01   Sosnowiec    PL,-59.98,expenses,1,10
+204,2024-04-29,PUMA Outlet Sosnowiec    Sosnowiec    PL,-69,expenses,1,10
+205,2024-04-29,UMBRO DESIGNER OUTLET    SOSNOWIEC    PL,-122.47,expenses,1,10
+206,2024-04-28,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-11.2,expenses,1,1
+207,2024-04-28,WERA MAGDALENA BI61438   Dabrowa GorniPL,-15.5,expenses,1,4
+208,2024-04-28,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-8.57,expenses,1,1
+209,2024-04-28,IKEA Retail Sp. z o. 0   Katowice     PL,-20,expenses,1,9
+210,2024-04-28,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-13.8,expenses,1,1
+211,2024-04-28,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-49.04,expenses,1,1
+212,2024-04-27,CRV*ZABKA Z6382 K.1 BE   DUBLIN       IE,-8.1,expenses,1,1
+213,2024-04-27,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-13.89,expenses,1,1
+214,2024-04-26,HoYoverse                SINGAPORE    SG,-21.64,expenses,1,2
+215,2024-04-26,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-42.83,expenses,1,1
+216,2024-04-26,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-27.13,expenses,1,1
+217,2024-04-25,EC*mPay aplikacja        Warszawa     PL,-12,expenses,1,4
+218,2024-04-25,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-8.4,expenses,1,1
+219,2024-04-24,EC*mPay aplikacja        Warszawa     PL,-5,expenses,1,4
+220,2024-04-24,EC*mPay aplikacja        Warszawa     PL,-5,expenses,1,4
+221,2024-04-24,ZABKA Z4089 K.1          PIEKARY SLASKPL,-5.79,expenses,1,1
+222,2024-04-23,EC*mPay aplikacja        Warszawa     PL,-5,expenses,1,4
+223,2024-04-23,EC*mPay aplikacja        Warszawa     PL,-5,expenses,1,4
+224,2024-04-23,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-25.99,expenses,1,1
+225,2024-04-23,ZABKA ZC070 K.1          BEDZIN       PL,-37.16,expenses,1,1
+226,2024-04-22,EC*mPay aplikacja        Warszawa     PL,-6,expenses,1,4
+227,2024-04-22,EC*mPay aplikacja        Warszawa     PL,-6,expenses,1,4
+228,2024-04-22,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-4.1,expenses,1,1
+229,2024-04-22,EURO SKLEP               BEDZIN       PL,-20.16,expenses,1,1
+230,2024-04-22,ZABKA ZC070 K.1          BEDZIN       PL,-23.47,expenses,1,1
+231,2024-04-22,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-12.71,expenses,1,1
+232,2024-04-21,PKP Warszawa             Warszawa     PL,-18,expenses,1,2
+233,2024-04-21,1-Minute 34304           Warszawa     PL,-13.99,expenses,1,1
+234,2024-04-21,EC*mPay aplikacja        Warszawa     PL,-5,expenses,1,4
+235,2024-04-21,Apteka NON STOP 01       Warszawa     PL,-7,expenses,1,7
+236,2024-04-21,RESTAURACJA GAN BEI      WARSZAWA     PL,-247,expenses,1,2
+237,2024-04-21,ZABKA Z5046 K.1          WARSZAWA     PL,-18.57,expenses,1,1
+238,2024-04-21,ZABKA Z5945 K.1          WARSZAWA     PL,-21.73,expenses,1,1
+239,2024-04-20,Zapiecek Krak. Przedmi   Warszawa     PL,-131.71,expenses,1,1
+240,2024-04-20,Galeria Wypiekow 12      Warszawa     PL,-12.8,expenses,1,4
+241,2024-04-20,CRV*ZABKA Z0733 K.1 BE   DUBLIN       IE,-9.58,expenses,1,1
+242,2024-04-20,ZLOTE SZATNIE            WARSZAWA     PL,-9,expenses,1,4
+243,2024-04-20,CENTRUM NAUKI KOPERNI    Warszawa     PL,-46,expenses,1,2
+244,2024-04-20,EC*mPay aplikacja        Warszawa     PL,-5,expenses,1,4
+245,2024-04-20,EC*mPay aplikacja        Warszawa     PL,-26,expenses,1,4
+246,2024-04-19,EC*mPay aplikacja        Warszawa     PL,-6,expenses,1,4
+247,2024-04-19,MARLENA LABEDZKA 13826   Wojkowice    PL,-42,expenses,1,4
+248,2024-04-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-35.7,expenses,1,1
+249,2024-04-19,ZABKA Z0025 K.2          WOJKOWICE    PL,-2.8,expenses,1,1
+250,2024-04-19,RATA KAPITAŁOWA KOMFORT,-84.62,expenses,1,5
+251,2024-04-19,KOMFORT  RATA ODSETKOWA,-21.83,expenses,1,5
+252,2024-04-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-30.24,expenses,1,1
+253,2024-04-17,CENTRUM STOMAT. ESTETI   DAB. GORNICZAPL,-150,expenses,1,7
+254,2024-04-16,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-4.2,expenses,1,1
+255,2024-04-16,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-52.38,expenses,1,1
+256,2024-04-16,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-11.38,expenses,1,1
+257,2024-04-15,AUTO EKO GAZ Sp.J.       Czeladz      PL,-80.02,expenses,1,1
+258,2024-04-15,AUTO EKO GAZ Sp.J.       Czeladz      PL,-104.32,expenses,1,1
+259,2024-04-15,STACJA KONTROLI          BEDZIN       PL,-161,expenses,1,3
+260,2024-04-13,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-3.7,expenses,1,1
+261,2024-04-13,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-16.8,expenses,1,1
+262,2024-04-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-79.03,expenses,1,1
+263,2024-04-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-157.46,expenses,1,1
+264,2024-04-12,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-63.14,expenses,1,1
+265,2024-04-10,Rella                    Czeladz      PL,-159.26,expenses,1,1
+266,2024-04-09,SPŁATA-0101865644 PAN STASIAK ADRIAN,1773.97,expenses,1,6
+267,2024-04-09,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-27.13,expenses,1,1
+268,2024-04-09,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-21.94,expenses,1,1
+269,2024-04-08,Rella                    Czeladz      PL,-31.43,expenses,1,1
+270,2024-04-08,Rella                    Czeladz      PL,-64,expenses,1,1
+271,2024-04-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-81.88,expenses,1,1
+272,2024-04-08,MARKET OBI 064           CZELADZ      PL,-8.99,expenses,1,9
+273,2024-04-07,ZABKA Z1984 K.1          SIEWIERZ     PL,-13.7,expenses,1,1
+274,2024-04-07,ZABKA Z8699 K.2          STRZYZOWICE  PL,-20.47,expenses,1,1
+275,2024-04-06,PHU JOANNA BRUZDA        Czeladz      PL,-8.5,expenses,1,1
+276,2024-04-06,Rella                    Czeladz      PL,-33.26,expenses,1,1
+277,2024-04-06,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-20.8,expenses,1,1
+278,2024-04-06,CRV*BAJ Lesna Siemiano   DUBLIN       IE,-3.8,expenses,1,1
+279,2024-04-06,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-6.62,expenses,1,1
+280,2024-04-03,EC*mPay aplikacja        Warszawa     PL,-2,expenses,1,4
+281,2024-04-03,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-22.6,expenses,1,1
+282,2024-04-03,MYJNIA                   WOJKOWICE    PL,-10,expenses,1,3
+283,2024-04-03,MYJNIA                   WOJKOWICE    PL,-5,expenses,1,3
+284,2024-04-02,AUTO EKO GAZ Sp.J.       Czeladz      PL,-105.21,expenses,1,1
+285,2024-04-02,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-78.22,expenses,1,1
+286,2024-04-01,ZABKA Z6382 K.1          BEDZIN       PL,-72.98,expenses,1,1
+287,2024-03-30,SPOTIFY                  STOCKHOLM    SE,-19.99,expenses,1,2
+288,2024-03-30,WAFELEK SUPERMARKET 26   PORAJ        PL,-34.46,expenses,1,4
+289,2024-03-29,Rella                    Czeladz      PL,-167.73,expenses,1,1
+290,2024-03-29,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-11.95,expenses,1,1
+291,2024-03-29,EURO SKLEP               BEDZIN       PL,-6.58,expenses,1,1
+292,2024-03-28,EC*mPay aplikacja        Warszawa     PL,-6,expenses,1,4
+293,2024-03-28,EC*mPay aplikacja        Warszawa     PL,-6,expenses,1,4
+294,2024-03-28,Anna Murawska            Bytom        PL,-26,expenses,1,10
+295,2024-03-28,Anna Murawska            Bytom        PL,-26,expenses,1,10
+296,2024-03-27,ROSSMANN                 Wojkowice    PL,-33.98,expenses,1,7
+297,2024-03-27,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-44.77,expenses,1,1
+298,2024-03-27,ZABKA ZC070 K.1          BEDZIN       PL,-2.99,expenses,1,1
+299,2024-03-26,AMZN*3lj3keZ2rLQrZRvBl   Luxembourg   LU,69.99,expenses,1,8
+300,2024-03-26,Rella                    Czeladz      PL,-152.29,expenses,1,1
+301,2024-03-25,Stacja Paliw WEGA      Czestochowa  PL,-113.44,expenses,1,3
+302,2024-03-25,Stacja Paliw WEGA      Czestochowa  PL,-6,expenses,1,3
+303,2024-03-25,6 Brzeczkowice Manual    Brzeczkowice PL,-15,expenses,1,4
+304,2024-03-25,14 Brzeczkowice Manual   Brzeczkowice PL,-15,expenses,1,4
+305,2024-03-25,3 Balice Manual (2)      Balice       PL,-15,expenses,1,2
+306,2024-03-25,14 Balice Manual (2)     Balice       PL,-15,expenses,1,2
+307,2024-03-25,PUB STACHERCZAK  9285    CZESTOCHOWA  PL,-8,expenses,1,2
+308,2024-03-25,PUB STACHERCZAK  9285    CZESTOCHOWA  PL,-8,expenses,1,2
+309,2024-03-25,ORLEN STACJA NR 4002     Morawica     PL,-14.49,expenses,1,3
+310,2024-03-25,MPL SERVICES SP. Z O     Balice       PL,-5,expenses,1,4
+311,2024-03-24,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-122.04,expenses,1,1
+312,2024-03-23,AUTO EKO GAZ Sp.J.       Czeladz      PL,-65.76,expenses,1,1
+313,2024-03-23,A334 Czeladz             Czeladz      PL,-78.8,expenses,1,1
+314,2024-03-23,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-84.99,expenses,1,1
+315,2024-03-23,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-78.78,expenses,1,1
+316,2024-03-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-62.76,expenses,1,1
+317,2024-03-21,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-4.38,expenses,1,1
+318,2024-03-21,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-44.35,expenses,1,1
+319,2024-03-21,MARKET OBI 064           CZELADZ      PL,-43.97,expenses,1,9
+320,2024-03-20,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-3.8,expenses,1,1
+321,2024-03-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-83.42,expenses,1,1
+322,2024-03-19,GMINA BYTOM MZDIM-DROP   BYTOM        PL,-4,expenses,1,4
+323,2024-03-19,APTEKA GRODZIECKA        BEDZIN       PL,-21.49,expenses,1,7
+324,2024-03-19,RATA KAPITAŁOWA KOMFORT,-83.34,expenses,1,5
+325,2024-03-19,KOMFORT  RATA ODSETKOWA,-23.11,expenses,1,5
+326,2024-03-18,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-3.98,expenses,1,1
+327,2024-03-18,LIDL GRODZIECKA          Czeladz      PL,-49.97,expenses,1,1
+328,2024-03-18,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-32.94,expenses,1,1
+329,2024-03-17,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-3.98,expenses,1,1
+330,2024-03-17,EURO SKLEP               BEDZIN       PL,-6.98,expenses,1,1
+331,2024-03-16,DELTAOILS - PLUS PROS    Czeladz      PL,-82.81,expenses,1,3
+332,2024-03-16,TK Maxx                  Czeladz      PL,-284.98,expenses,1,10
+333,2024-03-16,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-16.17,expenses,1,1
+334,2024-03-16,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-14.28,expenses,1,1
+335,2024-03-16,BARBER SPORT TYCHY       TYCHY        PL,-100,expenses,1,10
+336,2024-03-15,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-33.09,expenses,1,1
+337,2024-03-14,LUKE-BAROUSSE.MYKAJABI   CARRIERE     US,-105.01,expenses,1,11
+338,2024-03-14,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-21.55,expenses,1,1
+339,2024-03-14,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-50.71,expenses,1,1
+340,2024-03-13,KAUFLAND                 Bedzin       PL,-44.44,expenses,1,1
+341,2024-03-13,APTEKA GRODZIECKA        BEDZIN       PL,-47.98,expenses,1,7
+342,2024-03-12,APTEKA GRODZIECKA        BEDZIN       PL,-27.48,expenses,1,7
+343,2024-03-11,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-8.65,expenses,1,1
+344,2024-03-11,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-11.25,expenses,1,1
+345,2024-03-11,EURO SKLEP               BEDZIN       PL,-37.85,expenses,1,1
+346,2024-03-09,KAUFLAND                 Bedzin       PL,-93.37,expenses,1,1
+347,2024-03-08,SPŁATA-0101865644 PAN STASIAK ADRIAN,2653.11,expenses,1,6
+348,2024-03-08,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-11.92,expenses,1,1
+349,2024-03-08,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-5.95,expenses,1,1
+350,2024-03-08,Rella                    Czeladz      PL,-244.92,expenses,1,1
+351,2024-03-08,DELTAOILS - PLUS PROS    Czeladz      PL,-194.24,expenses,1,3
+352,2024-03-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-27.98,expenses,1,1
+353,2024-03-08,EURO SKLEP               BEDZIN       PL,-30.98,expenses,1,1
+354,2024-03-07,MARLENA LABEDZKA 1382    Wojkowice    PL,-42,expenses,1,4
+355,2024-03-07,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-32.06,expenses,1,1
+356,2024-03-06,Star Kebab Wojkowice     Wojkowice    PL,-26,expenses,1,1
+357,2024-03-06,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-20.49,expenses,1,1
+358,2024-03-06,APTEKA DOBRYCH RAD       WOJKOWICE    PL,-126.47,expenses,1,7
+359,2024-03-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-18.12,expenses,1,1
+360,2024-03-05,ZABKA ZC233 K.1          BEDZIN       PL,-15.79,expenses,1,1
+361,2024-03-04,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-5.7,expenses,1,1
+362,2024-03-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-11.88,expenses,1,1
+363,2024-03-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-15.96,expenses,1,1
+364,2024-03-03,EURO SKLEP               BEDZIN       PL,-21.49,expenses,1,1
+365,2024-03-02,Rella                    Czeladz      PL,-110.29,expenses,1,1
+366,2024-03-02,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-21.84,expenses,1,1
+367,2024-03-02,EURO SKLEP               BEDZIN       PL,-34.77,expenses,1,1
+368,2024-03-02,ZABKA ZC233 K.2          BEDZIN       PL,-2.8,expenses,1,1
+369,2024-03-01,AMZN*G37GZ2V35           Luxembourg   LU,-69.99,expenses,1,8
+370,2024-03-01,ZABKA ZC070 K.1          BEDZIN       PL,-2.2,expenses,1,1
+371,2024-02-29,ENJOY DOMINIKA PIETRY    Piekary SlaskPL,-2.99,expenses,1,1
+372,2024-02-29,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-2.8,expenses,1,1
+373,2024-02-29,SPOTIFY                  STOCKHOLM    SE,-19.99,expenses,1,2
+374,2024-02-29,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-14.09,expenses,1,1
+375,2024-02-29,ZABKA ZC233 K.1          BEDZIN       PL,-18.59,expenses,1,1
+376,2024-02-28,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-6.18,expenses,1,1
+377,2024-02-27,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-16.93,expenses,1,1
+378,2024-02-27,ZABKA ZC070 K.1          BEDZIN       PL,-3.98,expenses,1,1
+379,2024-02-26,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-62.44,expenses,1,1
+380,2024-02-25,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-3.98,expenses,1,1
+381,2024-02-25,MYJNIA                   WOJKOWICE    PL,-5,expenses,1,3
+382,2024-02-25,MYJNIA                   WOJKOWICE    PL,-15,expenses,1,3
+383,2024-02-24,APTEKA ISOFARM           PORAJ        PL,-34.65,expenses,1,7
+384,2024-02-24,EDYTA GIREK RYNKIEWICZ   PORAJ        PL,-18.99,expenses,1,1
+385,2024-02-24,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-33.55,expenses,1,1
+386,2024-02-24,WAFELEK SUPERMARKET 26   PORAJ        PL,-21.68,expenses,1,4
+387,2024-02-23,WAFELEK SUPERMARKET 26   PORAJ        PL,-2.49,expenses,1,4
+388,2024-02-22,BP-ANDALUZJA 490         PIEKARY SLASKPL,-92.87,expenses,1,3
+389,2024-02-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-13.78,expenses,1,1
+390,2024-02-21,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-3.98,expenses,1,1
+391,2024-02-20,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-3.98,expenses,1,1
+392,2024-02-20,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-30.89,expenses,1,1
+393,2024-02-20,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-14.7,expenses,1,1
+394,2024-02-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-14.68,expenses,1,1
+395,2024-02-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-36.31,expenses,1,1
+396,2024-02-19,ZABKA Z6382 K.1          BEDZIN       PL,-9.49,expenses,1,1
+397,2024-02-19,RATA KAPITAŁOWA KOMFORT,-82.07,expenses,1,5
+398,2024-02-19,KOMFORT  RATA ODSETKOWA,-24.38,expenses,1,5
+399,2024-02-18,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-4.38,expenses,1,1
+400,2024-02-18,EURO SKLEP               BEDZIN       PL,-24.97,expenses,1,1
+401,2024-02-18,ZABKA ZC233 K.2          BEDZIN       PL,-3.98,expenses,1,1
+402,2024-02-17,Rella                    Czeladz      PL,-210.95,expenses,1,1
+403,2024-02-17,Rella                    Czeladz      PL,-2.26,expenses,1,1
+404,2024-02-17,Rella                    Czeladz      PL,-30.99,expenses,1,1
+405,2024-02-17,Rella                    Czeladz      PL,-11.13,expenses,1,1
+406,2024-02-17,MCDONALDS 04             Czeladz      PL,-22.8,expenses,1,1
+407,2024-02-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-55.97,expenses,1,1
+408,2024-02-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-26.24,expenses,1,1
+409,2024-02-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-18.98,expenses,1,1
+410,2024-02-17,MARKET OBI 064           CZELADZ      PL,-158.49,expenses,1,9
+411,2024-02-16,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-5.88,expenses,1,1
+412,2024-02-16,EURO SKLEP               BEDZIN       PL,-10.07,expenses,1,1
+413,2024-02-15,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-5.4,expenses,1,1
+414,2024-02-15,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-20.18,expenses,1,1
+415,2024-02-15,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-31.21,expenses,1,1
+416,2024-02-14,ZAMKNIĘCIE/CZĘŚC. SPŁATA KOMFORT,-26748.32,expenses,1,12
+417,2024-02-14,KOMFORT RATA ODSETKOWA - WYRÓWNANIE,-316.15,expenses,1,5
+418,2024-02-14,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-12.63,expenses,1,1
+419,2024-02-14,Rella                    Czeladz      PL,-270.14,expenses,1,1
+420,2024-02-14,EURO SKLEP               BEDZIN       PL,-51.96,expenses,1,1
+421,2024-02-14,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-15.37,expenses,1,1
+422,2024-02-13,SPŁATA-0101865644 PAN STASIAK ADRIAN,28329.56,expenses,1,12
+423,2024-02-13,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-3.98,expenses,1,1
+424,2024-02-13,BP-ANDALUZJA 490         PIEKARY SLASKPL,-199.96,expenses,1,3
+425,2024-02-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-18.21,expenses,1,1
+426,2024-02-13,EURO SKLEP               BEDZIN       PL,-6.58,expenses,1,1
+427,2024-02-12,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-49.46,expenses,1,1
+428,2024-02-11,HoYoverse                SINGAPORE    SG,-21.44,expenses,1,2
+429,2024-02-10,Milano Sp. z o.o.8103    Poraj        PL,-15,expenses,1,1
+430,2024-02-10,EDYTA GIREK RYNKIEWICZ   PORAJ        PL,-49.5,expenses,1,1
+431,2024-02-09,SPŁATA-0101865644 PAN STASIAK ADRIAN,3752.72,expenses,1,6
+432,2024-02-09,Delikatesy Centrum Po    PORAJ        PL,-2.99,expenses,1,1
+433,2024-02-09,WAFELEK SUPERMARKET 26   PORAJ        PL,-14.38,expenses,1,4
+434,2024-02-09,DINO PORAJ               PORAJ        PL,-40.36,expenses,1,1
+435,2024-02-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-51.43,expenses,1,1
+436,2024-02-07,Rella                    Czeladz      PL,-20.52,expenses,1,1
+437,2024-02-07,EKSPRES SERWIS 01        Czeladz      PL,-18,expenses,1,4
+438,2024-02-07,Rella                    Czeladz      PL,-20.47,expenses,1,1
+439,2024-02-07,LIDL BEDZIN              Bedzin       PL,-5.7,expenses,1,1
+440,2024-02-07,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-10.28,expenses,1,1
+441,2024-02-07,MARKET OBI 064           CZELADZ      PL,-49.97,expenses,1,9
+442,2024-02-06,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-3.98,expenses,1,1
+443,2024-02-06,BP-ANDALUZJA 490         PIEKARY SLASKPL,-117.81,expenses,1,3
+444,2024-02-06,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-33.29,expenses,1,1
+445,2024-02-05,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-21.96,expenses,1,1
+446,2024-02-04,ORLEN STACJA NR 628      Wojkowice    PL,-19.99,expenses,1,3
+447,2024-02-04,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-20.38,expenses,1,1
+448,2024-02-04,HoYoverse                SINGAPORE    SG,-42.86,expenses,1,2
+449,2024-02-04,EURO SKLEP               BEDZIN       PL,-18.48,expenses,1,1
+450,2024-02-03,Rella                    Czeladz      PL,-63,expenses,1,1
+451,2024-02-03,ZIARENKO BOGUSLAW ZW     Bedzin       PL,-3.98,expenses,1,1
+452,2024-02-03,KIK TEXTIL SP. Z O.O.    BEDZIN       PL,-45,expenses,1,4
+453,2024-02-03,MARKET OBI 064           CZELADZ      PL,-26.98,expenses,1,9
+454,2024-02-02,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-58.82,expenses,1,1
+455,2024-02-01,Lidl Bedzin              Bedzin       PL,-10.46,expenses,1,1
+456,2024-01-30,A334 Czeladz             Czeladz      PL,-119.19,expenses,1,1
+457,2024-01-30,PEPCO 110299 CZELADZ 1   CZELADZ      PL,-12,expenses,1,10
+458,2024-01-30,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-50.87,expenses,1,1
+459,2024-01-26,SPOLEM PSS Sklep 28    CZESTOCHOWA  PL,-24.55,expenses,1,1
+460,2024-01-25,SPOLEM PSS Sklep 28    CZESTOCHOWA  PL,-32.16,expenses,1,1
+461,2024-01-24,PAULINA FREJOWSKA PAN    Bedzin       PL,-28,expenses,1,1
+462,2024-01-24,CASTORAMA CZESTOCHOWA    Czestochowa  PL,-11.98,expenses,1,9
+463,2024-01-24,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-19.99,expenses,1,1
+464,2024-01-22,Rella                    Czeladz      PL,-61.96,expenses,1,1
+465,2024-01-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-35.71,expenses,1,1
+466,2024-01-22,MARKET OBI 064           CZELADZ      PL,-43.64,expenses,1,9
+467,2024-01-20,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-25.75,expenses,1,1
+468,2024-01-19,BP-ANDALUZJA 490         PIEKARY SLASKPL,-200.46,expenses,1,3
+469,2024-01-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-48.99,expenses,1,1
+470,2024-01-19,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-9.5,expenses,1,1
+471,2024-01-19,RATA KAPITAŁOWA KOMFORT,-1448.03,expenses,1,5
+472,2024-01-19,KOMFORT  RATA ODSETKOWA,-459.07,expenses,1,5
+473,2024-01-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-48.19,expenses,1,1
+474,2024-01-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-6.77,expenses,1,1
+475,2024-01-15,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-6.3,expenses,1,1
+476,2024-01-15,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-79.86,expenses,1,1
+477,2024-01-15,MARKET OBI 064           CZELADZ      PL,-45.47,expenses,1,9
+478,2024-01-13,DELIKATESY CENTRUM       KOZIEGLOWY   PL,-34.97,expenses,1,1
+479,2024-01-12,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-14.62,expenses,1,1
+480,2024-01-12,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-9.96,expenses,1,1
+481,2024-01-11,CIRCLE K BEDZIN, P       BEDZIN       PL,-150,expenses,1,3
+482,2024-01-11,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-20.27,expenses,1,1
+483,2024-01-10,SPŁATA-0101865644 PAN STASIAK ADRIAN,3875.58,expenses,1,6
+484,2024-01-10,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-35.6,expenses,1,1
+485,2024-01-09,MARLENA LABEDZKA 1382    Wojkowice    PL,-42,expenses,1,4
+486,2024-01-09,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-61.05,expenses,1,1
+487,2024-01-09,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-44.08,expenses,1,1
+488,2024-01-09,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-30.58,expenses,1,1
+489,2024-01-09,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-12.47,expenses,1,1
+490,2024-01-08,LEROY MERLIN KATOWICE    Katowice     PL,-31.47,expenses,1,9
+491,2024-01-08,Rella                    Czeladz      PL,-96.96,expenses,1,1
+492,2024-01-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-25.01,expenses,1,1
+493,2024-01-08,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-18.59,expenses,1,1
+494,2024-12-31,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-101.84,expenses,1,3
+495,2024-12-31,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-30.61,expenses,1,1
+496,2024-12-30,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-4.2,expenses,1,1
+497,2024-12-30,Rella                    Czeladz      PL G3356,-15.99,expenses,1,1
+498,2024-12-30,Spotify P32D1ADA56       Stockholm    SE,-23.99,expenses,1,2
+499,2024-12-30,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-18.38,expenses,1,1
+500,2024-12-30,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-19.67,expenses,1,1
+501,2024-12-30,HALF PRICE               Czeladz      PL G3356,-69.99,expenses,1,10
+502,2024-12-29,ZABKA Z6382 K.1          BEDZIN       PL G3356,-17.99,expenses,1,1
+503,2024-12-28,PIEKARNIA CIASTKARNIA    Czeladz      PL G3356,-6,expenses,1,1
+504,2024-12-28,Rella                    Czeladz      PL G3356,-33.16,expenses,1,1
+505,2024-12-28,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-28.83,expenses,1,1
+506,2024-12-28,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-23.98,expenses,1,1
+507,2024-12-28,JYSK SP. Z O.O.          BEDZIN       PL G3356,-35,expenses,1,10
+508,2024-12-28,EURO SKLEP               BEDZIN       PL G3356,-3.69,expenses,1,1
+509,2024-12-26,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-108.57,expenses,1,3
+510,2024-12-26,pakietyoksystem.pl       Warszawa     PL,-72,expenses,1,2
+511,2024-12-26,ZABKA ZA768 K.1          BEDZIN       PL G3356,-21.6,expenses,1,1
+512,2024-12-26,ZABKA Z0008 K.1          DABROWA GORNIPL G3356,-2.5,expenses,1,1
+513,2024-12-25,ZABKA Z6382 K.1          BEDZIN       PL G3356,-6.99,expenses,1,1
+514,2024-12-25,ZABKA Z6382 K.1          BEDZIN       PL G3356,-34.2,expenses,1,1
+515,2024-12-24,HM                       Czeladz      PL G3356,-127.99,expenses,1,10
+516,2024-12-24,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-8.4,expenses,1,1
+517,2024-12-24,Rella                    Czeladz      PL G3356,-13.46,expenses,1,1
+518,2024-12-24,Rella                    Czeladz      PL G3356,-42.03,expenses,1,1
+519,2024-12-24,TRAFICA HAWANA           CZELADZ      PL G3356,-45,expenses,1,1
+520,2024-12-22,ZABKA Z6382 K.1          BEDZIN       PL G3356,-5.98,expenses,1,1
+521,2024-12-21,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-55.6,expenses,1,1
+522,2024-12-20,ZABKA ZC007 K.1          BYTOM        PL G3356,-2.99,expenses,1,1
+523,2024-12-19,CENTRUM MED. WIDUCHOW    KATOWICE     PL G3356,-350,expenses,1,7
+524,2024-12-19,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-121.18,expenses,1,3
+525,2024-12-19,ZABKA ZC233 K.1          BEDZIN       PL G3356,-9,expenses,1,1
+526,2024-12-19,ZABKA Z6382 K.1          BEDZIN       PL G3356,-13.5,expenses,1,1
+527,2024-12-19,RATA KAPITAŁOWA KOMFORT,-95.64,expenses,1,5
+528,2024-12-19,KOMFORT  RATA ODSETKOWA,-10.81,expenses,1,5
+529,2024-12-18,MYJNIA VIVA INWESTYCJE   PYSKOWICE    PL G3356,-10,expenses,1,3
+530,2024-12-18,MYJNIA VIVA INWESTYCJE   PYSKOWICE    PL G3356,-20,expenses,1,3
+531,2024-12-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-19.97,expenses,1,1
+532,2024-12-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-26.18,expenses,1,1
+533,2024-12-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-27.99,expenses,1,1
+534,2024-12-17,EURO SKLEP               BEDZIN       PL G3356,-8.99,expenses,1,1
+535,2024-12-17,EURO SKLEP               BEDZIN       PL G3356,-5.68,expenses,1,1
+536,2024-12-16,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-4.6,expenses,1,1
+537,2024-12-16,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-17.86,expenses,1,1
+538,2024-12-16,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-23.86,expenses,1,1
+539,2024-12-16,EURO SKLEP               BEDZIN       PL G3356,-7.18,expenses,1,1
+540,2024-12-15,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-11.6,expenses,1,1
+541,2024-12-15,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-11.5,expenses,1,1
+542,2024-12-15,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-124.62,expenses,1,3
+543,2024-12-15,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-8.36,expenses,1,1
+544,2024-12-15,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-4.78,expenses,1,1
+545,2024-12-14,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-52.18,expenses,1,1
+546,2024-12-13,SKLEP SPOZYWCZY          Hutki        PL G3356,-17.56,expenses,1,1
+547,2024-12-12,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-44.47,expenses,1,3
+548,2024-12-12,BRICOMARCHE MALOREON S   Wojkowice    PL G3356,-15.98,expenses,1,9
+549,2024-12-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+550,2024-12-12,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-2.1,expenses,1,1
+551,2024-12-12,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-29.25,expenses,1,1
+552,2024-12-11,HoYoverse                SINGAPORE    SG,-21.63,expenses,1,2
+553,2024-12-09,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-6.3,expenses,1,1
+554,2024-12-09,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-20.56,expenses,1,1
+555,2024-12-08,ZABKA Z3110 K.2          BEDZIN       PL G3356,-2.99,expenses,1,1
+556,2024-12-07,A444 Wojkowice           Wojkowice    PL G3356,-16.23,expenses,1,3
+557,2024-12-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+558,2024-12-06,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-11.75,expenses,1,1
+559,2024-12-05,MPAY SA             -    Warszawa     PL,-2,expenses,1,2
+560,2024-12-05,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-4.2,expenses,1,1
+561,2024-12-05,Rella                    Czeladz      PL G3356,-68.42,expenses,1,1
+562,2024-12-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-9.1,expenses,1,1
+563,2024-12-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-44.38,expenses,1,1
+564,2024-12-04,SPŁATA-0101865644 PAN STASIAK ADRIAN,3257,expenses,1,6
+565,2024-12-04,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-4.6,expenses,1,1
+566,2024-12-04,EURO SKLEP               BEDZIN       PL G3356,-13.89,expenses,1,1
+567,2024-12-03,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-14,expenses,1,1
+568,2024-12-02,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-39.9,expenses,1,1
+569,2024-12-01,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-72.56,expenses,1,3
+570,2024-12-01,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-18.2,expenses,1,1
+571,2024-12-01,EURO SKLEP               BEDZIN       PL G3356,-15.48,expenses,1,1
+572,2024-11-30,Spotify P31EE2C24D       Stockholm    SE,-23.99,expenses,1,2
+573,2024-11-29,JMP S.A. BIEDRONKA 154   BEDZIN       PL G0952,-28.54,expenses,1,1
+574,2024-11-28,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-50.01,expenses,1,3
+575,2024-11-28,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-8.98,expenses,1,1
+576,2024-11-27,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-6.7,expenses,1,1
+577,2024-11-27,PIEKARNIA CIASTKARNI 0   Czeladz      PL G3356,-14,expenses,1,1
+578,2024-11-27,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-38.51,expenses,1,1
+579,2024-11-27,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-106,expenses,1,1
+580,2024-11-27,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-35.96,expenses,1,1
+581,2024-11-26,pakietyoksystem.pl       Warszawa     PL,-72,expenses,1,2
+582,2024-11-26,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-89.55,expenses,1,1
+583,2024-11-26,DOZ APTEKA DBAM O ZDRO   BYTOM        PL G3356,-82.98,expenses,1,7
+584,2024-11-25,JMP S.A. BIEDRONKA 407   BYTOM        PL G3356,-19.48,expenses,1,1
+585,2024-11-25,JMP S.A. BIEDRONKA 407   BYTOM        PL G3356,-15.96,expenses,1,1
+586,2024-11-25,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-16.04,expenses,1,1
+587,2024-11-25,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-12.16,expenses,1,1
+588,2024-11-25,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-7.86,expenses,1,1
+589,2024-11-25,ZABKA ZC007 K.1          BYTOM        PL G3356,-19.2,expenses,1,1
+590,2024-11-25,CENTRUM MED. WIDUCHOW    KATOWICE     PL,-350,expenses,1,7
+591,2024-11-24,Kasa nr 9                Katowice     PL G3356,-27,expenses,1,4
+592,2024-11-24,June 16 Aneta Kumor      Michalowice  PL G3356,-20,expenses,1,4
+593,2024-11-24,ONIGIRI BENTO SC         WARSZAWA     PL G3356,-37,expenses,1,1
+594,2024-11-24,AURA                     WARSZAWA     PL G3356,-25,expenses,1,1
+595,2024-11-24,PHO 67                   WARSZAWA     PL G3356,-35,expenses,1,1
+596,2024-11-24,MANGO                    WARSZAWA     PL G3356,-15,expenses,1,1
+597,2024-11-24,GAME OVER                Krakow       PL G3356,-20,expenses,1,1
+598,2024-11-23,Rella                    Czeladz      PL G3356,-186.99,expenses,1,1
+599,2024-11-23,Rella                    Czeladz      PL G3356,-30.23,expenses,1,1
+600,2024-11-22,IKEA Retail Sp. z o. 0   Katowice     PL G3356,-37,expenses,1,9
+601,2024-11-22,IKEA Retail Sp. z o. 0   Katowice     PL G3356,-4,expenses,1,9
+602,2024-11-22,IKEA Retail Sp. z o.o.   Katowice     PL G3356,-64.98,expenses,1,9
+603,2024-11-21,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-4.2,expenses,1,1
+604,2024-11-21,KAUFLAND                 Bedzin       PL G3356,-89.88,expenses,1,1
+605,2024-11-21,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-29.88,expenses,1,1
+606,2024-11-20,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-131.34,expenses,1,3
+607,2024-11-20,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-49.97,expenses,1,3
+608,2024-11-20,DECATHLON SOSNOWIEC 01   Sosnowiec    PL G3356,-129.97,expenses,1,10
+609,2024-11-20,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-15.4,expenses,1,1
+610,2024-11-20,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-91.84,expenses,1,1
+611,2024-11-19,MPAY SA             -    Warszawa     PL,-6.6,expenses,1,2
+612,2024-11-19,MARLENA LABEDZKA 13826   Wojkowice    PL G3356,-45,expenses,1,4
+613,2024-11-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-108.03,expenses,1,1
+614,2024-11-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-5.87,expenses,1,1
+615,2024-11-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-19.94,expenses,1,1
+616,2024-11-19,RATA KAPITAŁOWA KOMFORT,-94.19,expenses,1,5
+617,2024-11-19,KOMFORT  RATA ODSETKOWA,-12.26,expenses,1,5
+618,2024-11-18,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-27.2,expenses,1,1
+619,2024-11-17,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-25.1,expenses,1,1
+620,2024-11-16,LIDL GRODZIECKA          Czeladz      PL G3356,-43.82,expenses,1,1
+621,2024-11-15,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-57.62,expenses,1,1
+622,2024-11-14,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-193.77,expenses,1,1
+623,2024-11-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+624,2024-11-12,MARKET OBI 064           CZELADZ      PL,-65.47,expenses,1,9
+625,2024-11-10,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-152.33,expenses,1,3
+626,2024-11-10,PRO*EJEZYKANGIELSKI.PL   WARSZAWA     PL,-697,expenses,1,11
+627,2024-11-10,EURO SKLEP               BEDZIN       PL G3356,-73.67,expenses,1,1
+628,2024-11-09,Miejska Arena Kul58688   Lodz         PL G3356,-50,expenses,1,2
+629,2024-11-09,McDonalds 174 Rzgow 1    Rzgow        PL G3356,-21.2,expenses,1,1
+630,2024-11-09,ORLEN STACJA NR 487      Stara gadka  PL G3356,-96.58,expenses,1,3
+631,2024-11-09,HoYoverse                SINGAPORE    SG,-21.54,expenses,1,2
+632,2024-11-09,SPŁATA-0101865644 PAN STASIAK ADRIAN,3156.3,expenses,1,6
+633,2024-11-08,LIDL GRODZIECKA          Czeladz      PL G3356,-181.69,expenses,1,1
+634,2024-11-08,PEPCO 110299 CZELADZ 1   CZELADZ      PL G3356,-133,expenses,1,10
+635,2024-11-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+636,2024-11-06,PHU Ort-Med Jacek74387   Bedzin       PL,-150,expenses,1,7
+637,2024-11-06,JYSK SP. Z O.O.          BEDZIN       PL,-100,expenses,1,9
+638,2024-11-06,MARKET OBI 064           CZELADZ      PL,-31.48,expenses,1,9
+639,2024-11-06,LIDL BEDZIN              Bedzin       PL G3356,-114.37,expenses,1,1
+640,2024-11-03,Norton *NP2103955142     Amersfoort   NL,-99.99,expenses,1,4
+641,2024-10-30,Spotify P3118A8C7D       Stockholm    SE,-23.99,expenses,1,2
+642,2024-10-26,pakietyoksystem.pl       Warszawa     PL,-72,expenses,1,2
+643,2024-10-23,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-30.36,expenses,1,1
+644,2024-10-23,ZABKA Z9022 K.1          PIEKARY SLASKPL G3356,-2.99,expenses,1,1
+645,2024-10-22,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-26.05,expenses,1,1
+646,2024-10-22,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-23.95,expenses,1,1
+647,2024-10-21,FURHEART                 Katowice     PL G3356,-5,expenses,1,1
+648,2024-10-21,FURHEART 01              Katowice     PL G3356,-20,expenses,1,1
+649,2024-10-21,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-127.44,expenses,1,3
+650,2024-10-21,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-4.49,expenses,1,1
+651,2024-10-21,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-33.42,expenses,1,1
+652,2024-10-20,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-18.3,expenses,1,1
+653,2024-10-20,EURO SKLEP               BEDZIN       PL G3356,-37.18,expenses,1,1
+654,2024-10-20,PAULINA FREJOWSKA PAN    Bedzin       PL G3356,-60,expenses,1,1
+655,2024-10-19,PHU JOANNA BRUZDA        Czeladz      PL G3356,-12,expenses,1,1
+656,2024-10-19,Rella                    Czeladz      PL G3356,-51.82,expenses,1,1
+657,2024-10-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-60.68,expenses,1,1
+658,2024-10-19,JMP S.A. BIEDRONKA 453   WOJKOWICE    PL G3356,-62.94,expenses,1,1
+659,2024-10-18,PIEKARNIA CIASTKARNI 0   Czeladz      PL G3356,-14.4,expenses,1,1
+660,2024-10-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-38.72,expenses,1,1
+661,2024-10-18,RATA KAPITAŁOWA KOMFORT,-92.76,expenses,1,5
+662,2024-10-18,KOMFORT  RATA ODSETKOWA,-13.69,expenses,1,5
+663,2024-10-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-18.95,expenses,1,1
+664,2024-10-17,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-11.98,expenses,1,1
+665,2024-10-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-17.54,expenses,1,1
+666,2024-10-17,APTEKA GRODZIECKA        BEDZIN       PL G3356,-73.99,expenses,1,7
+667,2024-10-16,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-97.01,expenses,1,3
+668,2024-10-16,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-44.52,expenses,1,1
+669,2024-10-16,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-10.87,expenses,1,1
+670,2024-10-15,LIDL 2268                Psary        PL G3356,-16.85,expenses,1,1
+671,2024-10-15,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-11.76,expenses,1,1
+672,2024-10-14,PIEKARNIA CIASTKARNIA    Czeladz      PL G3356,-13.1,expenses,1,1
+673,2024-10-14,TICKETMASTER POLAND      WARSZAWA     PL,-249,expenses,1,2
+674,2024-10-14,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-50.49,expenses,1,1
+675,2024-10-13,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-20.3,expenses,1,1
+676,2024-10-13,EURO SKLEP               BEDZIN       PL G3356,-60.64,expenses,1,1
+677,2024-10-13,HoYoverse                SINGAPORE    SG,-21.03,expenses,1,2
+678,2024-10-12,Rella                    Czeladz      PL G3356,-217.99,expenses,1,1
+679,2024-10-12,PUB DOLCE VITA           Katowice     PL G3356,-13,expenses,1,1
+680,2024-10-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+681,2024-10-12,PTWP EVENT               KATOWICE     PL G3356,-5,expenses,1,2
+682,2024-10-12,ZABKA ZB845 K.1          KATOWICE     PL G3356,-17.69,expenses,1,1
+683,2024-10-11,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-54.74,expenses,1,1
+684,2024-10-10,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-21.18,expenses,1,1
+685,2024-10-10,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-44.11,expenses,1,1
+686,2024-10-10,ZABKA Z6382 K.2          BEDZIN       PL G3356,-16.38,expenses,1,1
+687,2024-10-10,APTEKA GRODZIECKA        BEDZIN       PL G3356,-33.99,expenses,1,7
+688,2024-10-09,SPŁATA-0101865644 PAN STASIAK ADRIAN,3217.73,expenses,1,6
+689,2024-10-09,ORLEN STACJA NR 628      Wojkowice    PL G3356,-56.99,expenses,1,3
+690,2024-10-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-57.98,expenses,1,1
+691,2024-10-07,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-16.8,expenses,1,1
+692,2024-10-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+693,2024-10-07,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-59.83,expenses,1,1
+694,2024-09-30,AUTO EKO GAZ Sp.J.       Czeladz      PL G4987,-112.07,expenses,1,3
+695,2024-09-30,Spotify P3051C7232       Stockholm    SE,-23.99,expenses,1,2
+696,2024-09-30,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-47.98,expenses,1,1
+697,2024-09-30,APTEKA GRODZIECKA        BEDZIN       PL,-120.94,expenses,1,7
+698,2024-09-28,STUDIO REKLAMY WENA- M   Olawa        PL G4987,-22,expenses,1,2
+699,2024-09-28,DOM NOTRE DAME   54187   Wroclaw      PL G4987,-62,expenses,1,2
+700,2024-09-27,LIDL GRODZIECKA          Czeladz      PL G4987,-41.27,expenses,1,1
+701,2024-09-27,JMP S.A. BIEDRONKA 154   BEDZIN       PL G4987,-6.28,expenses,1,1
+702,2024-09-26,LIDL GRODZIECKA          Czeladz      PL G4987,-155.06,expenses,1,1
+703,2024-09-26,PIEKARNIA CIASTKARNI 0   Czeladz      PL G4987,-12.5,expenses,1,1
+704,2024-09-26,pakietyoksystem.pl       Warszawa     PL,-72,expenses,1,2
+705,2024-09-26,WELL FITNESS             CZELADZ      PL G4987,-25,expenses,1,7
+706,2024-09-25,PŁACĘ Z CITI HANDLOWY-KARTA,-249,expenses,1,4
+707,2024-09-25,MARLENA LABEDZKA 13826   Wojkowice    PL G4987,-43,expenses,1,4
+708,2024-09-25,JMP S.A. BIEDRONKA 154   BEDZIN       PL G4987,-7.14,expenses,1,1
+709,2024-09-24,CRV*LIDL GRODZIECKA CZ   DUBLIN       IE,-24.34,expenses,1,1
+710,2024-09-24,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-10.99,expenses,1,1
+711,2024-09-24,CRV*NEMO WODNY SWIAT D   DUBLIN       IE,-12,expenses,1,2
+712,2024-09-24,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-13.05,expenses,1,1
+713,2024-09-23,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-35.6,expenses,1,1
+714,2024-09-23,CRV*AUTO EKO GAZ Sp.J.   DUBLIN       IE,-95.26,expenses,1,3
+715,2024-09-22,CRV*ZABKA Z6382 K.1 BE   DUBLIN       IE,-16.2,expenses,1,1
+716,2024-09-22,CRV*ZABKA ZC007 K.1 BY   DUBLIN       IE,-14.39,expenses,1,1
+717,2024-09-22,CRV*ZABKA ZC233 K.1 BE   DUBLIN       IE,-27.97,expenses,1,1
+718,2024-09-22,CRV*AUTO EKO GAZ Sp.J.   DUBLIN       IE,-100.03,expenses,1,3
+719,2024-09-22,CRV*ORLEN STACJA NR 62   DUBLIN       IE,-41.02,expenses,1,3
+720,2024-09-21,CRV*BP-ANDALUZJA 490 P   DUBLIN       IE,-13.98,expenses,1,3
+721,2024-09-21,CRV*LIDL 2218 BYTOM PO   DUBLIN       IE,-37.54,expenses,1,1
+722,2024-09-21,CRV*LIDL 2218 BYTOM PO   DUBLIN       IE,-54.01,expenses,1,1
+723,2024-09-20,KAUFLAND                 Katowice     PL,-15.63,expenses,1,1
+724,2024-09-20,CRV*PIEKARNIA CIASTKAR   DUBLIN       IE,-8.9,expenses,1,1
+725,2024-09-19,AUTO EKO GAZ Sp.J.       Czeladz      PL,-106.01,expenses,1,1
+726,2024-09-19,RATA KAPITAŁOWA KOMFORT,-91.35,expenses,1,5
+727,2024-09-19,KOMFORT  RATA ODSETKOWA,-15.1,expenses,1,5
+728,2024-09-18,LIDL GRODZIECKA          Czeladz      PL,-67.8,expenses,1,1
+729,2024-09-18,P WIELOBRANZOWE          CZESTOCHOWA  PL,-17,expenses,1,1
+730,2024-09-18,ZABKA ZD350 K.1          CZESTOCHOWA  PL,-17,expenses,1,1
+731,2024-09-17,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-43.2,expenses,1,1
+732,2024-09-17,CRV*PIEKARNIA CIASTKAR   DUBLIN       IE,-3.8,expenses,1,1
+733,2024-09-16,BRICOMARCHE MALOREON S   Wojkowice    PL,-18.99,expenses,1,9
+734,2024-09-16,LIDL GRODZIECKA          Czeladz      PL,-53.93,expenses,1,1
+735,2024-09-16,EURO SKLEP               BEDZIN       PL,-37.37,expenses,1,1
+736,2024-09-16,APTEKA GRODZIECKA        BEDZIN       PL,-31.99,expenses,1,7
+737,2024-09-15,AUTO EKO GAZ Sp.J.       Czeladz      PL,-115.66,expenses,1,1
+738,2024-09-14,CRV*LIDL GRODZIECKA CZ   DUBLIN       IE,-50.04,expenses,1,1
+739,2024-09-14,CRV*ZIARENKO BOGUSLAW    DUBLIN       IE,-16.2,expenses,1,1
+740,2024-09-14,CRV*AUCHAN CZESTOCHOWA   DUBLIN       IE,-9.54,expenses,1,1
+741,2024-09-14,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-45.9,expenses,1,1
+742,2024-09-13,HoYoverse                SINGAPORE    SG,-20.84,expenses,1,2
+743,2024-09-13,CRV*CENTRUM STOMAT. ES   DUBLIN       IE,-400,expenses,1,7
+744,2024-09-12,CRV*ZIARENKO BOGUSLAW    DUBLIN       IE,-14.45,expenses,1,1
+745,2024-09-12,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-15.26,expenses,1,1
+746,2024-09-12,EURO-NET SP. Z O.O.      CZELADZ      PL,-49,expenses,1,8
+747,2024-09-12,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-26.06,expenses,1,1
+748,2024-09-11,SPŁATA-0101865644 PAN STASIAK ADRIAN,1040,expenses,1,6
+749,2024-09-11,SPŁATA-0101865644 PAN STASIAK ADRIAN,700,expenses,1,6
+750,2024-09-11,PHU JOANNA BRUZDA        Czeladz      PL,-19.5,expenses,1,1
+751,2024-09-11,AUTO EKO GAZ Sp.J.       Czeladz      PL,-108.7,expenses,1,1
+752,2024-09-11,Rella                    Czeladz      PL,-84.08,expenses,1,1
+753,2024-09-11,CRV*ZABKA Z7090 K.1 SO   DUBLIN       IE,-23.39,expenses,1,1
+754,2024-09-11,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-30.54,expenses,1,1
+755,2024-09-10,SPŁATA-0101865644 PAN STASIAK ADRIAN,1021.23,expenses,1,6
+756,2024-09-10,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-36.72,expenses,1,1
+757,2024-09-09,BRICOMARCHE MALOREON S   Wojkowice    PL,-9.68,expenses,1,9
+758,2024-09-09,LIDL 2218                Bytom        PL,-15.98,expenses,1,1
+759,2024-09-09,CCC                      Czeladz      PL,-11.98,expenses,1,10
+760,2024-09-09,PL PH CZELADZ            Czeladz      PL,-9.99,expenses,1,1
+761,2024-09-09,JMP S.A. BIEDRONKA 407   BYTOM        PL,-17.09,expenses,1,1
+762,2024-09-09,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-20.76,expenses,1,1
+763,2024-09-08,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-16.2,expenses,1,1
+764,2024-09-08,MYJNIA                   WOJKOWICE    PL,-15,expenses,1,3
+765,2024-09-08,MYJNIA                   WOJKOWICE    PL,-2,expenses,1,3
+766,2024-09-08,MYJNIA                   WOJKOWICE    PL,-5,expenses,1,3
+767,2024-09-07,Stacja Paliw MOYA 289    Dabrowa GorniPL,-150.86,expenses,1,3
+768,2024-09-07,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-12.3,expenses,1,1
+769,2024-09-07,PEPCO 110314 DABROWA G   DABROWA GORNIPL,-27,expenses,1,10
+770,2024-09-07,EURO-NET SP. Z O.O.      DABROWA GORNIPL,-1039.99,expenses,1,8
+771,2024-09-07,SBAR SPOLKA Z O.O.       CHORZOW      PL,-55.98,expenses,1,1
+772,2024-09-07,EMPIK S.A.               DABROWA GORNIPL,-27.99,expenses,1,11
+773,2024-09-07,AUCHAN POLSKA SP. Z O.   Dabrowa GorniPL,-1.99,expenses,1,1
+774,2024-09-06,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-62.98,expenses,1,1
+775,2024-09-06,ZABKA ZC226 K.1          SOSNOWIEC    PL,-10.27,expenses,1,1
+776,2024-09-06,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-16.06,expenses,1,1
+777,2024-09-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-49.47,expenses,1,1
+778,2024-09-04,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-9.4,expenses,1,1
+779,2024-09-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-9.67,expenses,1,1
+780,2024-09-04,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-7.93,expenses,1,1
+781,2024-09-03,AUTO EKO GAZ Sp.J.       Czeladz      PL,-105.31,expenses,1,1
+782,2024-09-03,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-27.86,expenses,1,1
+783,2024-09-02,ROSSMANN 01              Wojkowice    PL,-30.98,expenses,1,7
+784,2024-09-02,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-37.03,expenses,1,1
+785,2024-09-02,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-6.57,expenses,1,1
+786,2024-09-01,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-11.6,expenses,1,1
+787,2024-09-01,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-10.2,expenses,1,1
+788,2024-09-01,ZABKA ZC233 K.1          BEDZIN       PL,-27.29,expenses,1,1
+789,2024-09-01,EURO SKLEP               BEDZIN       PL,-11.17,expenses,1,1
+790,2024-08-31,RoHeRo s.c.              TYCHY        PL,-10,expenses,1,4
+791,2024-08-31,RoHeRo s.c. - sezon      TYCHY        PL,-10,expenses,1,4
+792,2024-08-31,RoHeRo s.c.              TYCHY        PL,-17,expenses,1,4
+793,2024-08-31,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-15.4,expenses,1,1
+794,2024-08-31,AMIC POLSKA sp. z o. 0   ZABRZE       PL,-3.99,expenses,1,4
+795,2024-08-31,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-29.75,expenses,1,1
+796,2024-08-31,ZABKA Z7649 K.1          PSARY        PL,-2.5,expenses,1,1
+797,2024-08-30,BIALY SEBASTIAN PHU S    Dabrowa GorniPL,-10,expenses,1,1
+798,2024-08-30,CRV*Rella Czeladz POL    DUBLIN       IE,-26.99,expenses,1,1
+799,2024-08-30,CRV*DINO PIEKARY SLASK   DUBLIN       IE,-7.27,expenses,1,1
+800,2024-08-30,Spotify P2F05D2A9D       Stockholm    SE,-23.99,expenses,1,2
+801,2024-08-30,Amazon.pl*5E54B2YY5      AMAZON.PL    LU,-81.21,expenses,1,8
+802,2024-08-30,ZABKA Z7090 K.1          SOSNOWIEC    PL,-3.5,expenses,1,1
+803,2024-08-29,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-4.2,expenses,1,1
+804,2024-08-29,AUTO EKO GAZ Sp.J.       Czeladz      PL,-111.55,expenses,1,1
+805,2024-08-29,MYJNIA                   WOJKOWICE    PL,-2,expenses,1,3
+806,2024-08-29,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-54.9,expenses,1,1
+807,2024-08-28,Star Kebab Wojkowice     Wojkowice    PL,-26,expenses,1,1
+808,2024-08-28,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-10.2,expenses,1,1
+809,2024-08-28,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-14.28,expenses,1,1
+810,2024-08-27,Star Kebab Wojkowice     Wojkowice    PL,-26,expenses,1,1
+811,2024-08-26,pakietyoksystem.pl       Warszawa     PL,-72,expenses,1,2
+812,2024-08-26,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-52.71,expenses,1,1
+813,2024-08-25,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-6.27,expenses,1,1
+814,2024-08-25,POLISH ICE               WOJKOWICE    PL,-16,expenses,1,1
+815,2024-08-25,ZABKA ZA714 K.1          BEDZIN       PL,-14.97,expenses,1,1
+816,2024-08-24,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-5.2,expenses,1,1
+817,2024-08-24,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-6.3,expenses,1,1
+818,2024-08-24,AUTO EKO GAZ Sp.J.       Czeladz      PL,-84.82,expenses,1,1
+819,2024-08-24,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-8.36,expenses,1,1
+820,2024-08-24,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-4.69,expenses,1,1
+821,2024-08-24,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-31.64,expenses,1,1
+822,2024-08-23,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-2.3,expenses,1,1
+823,2024-08-23,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-3.65,expenses,1,1
+824,2024-08-22,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-9.85,expenses,1,1
+825,2024-08-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-24.17,expenses,1,1
+826,2024-08-21,Allegro                  Poznan       PL,-632.94,expenses,1,8
+827,2024-08-21,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-73.27,expenses,1,1
+828,2024-08-20,LIDL GRODZIECKA          Czeladz      PL,-32.05,expenses,1,1
+829,2024-08-20,PAULINA FREJOWSKA PAN    Bedzin       PL,-30,expenses,1,1
+830,2024-08-19,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-4.2,expenses,1,1
+831,2024-08-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-14.62,expenses,1,1
+832,2024-08-19,RATA KAPITAŁOWA KOMFORT,-89.96,expenses,1,5
+833,2024-08-19,KOMFORT  RATA ODSETKOWA,-16.49,expenses,1,5
+834,2024-08-17,AUTO EKO GAZ Sp.J.       Czeladz      PL,-56.18,expenses,1,1
+835,2024-08-17,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-114.11,expenses,1,1
+836,2024-08-16,LIDL GRODZIECKA          Czeladz      PL,-74.05,expenses,1,1
+837,2024-08-15,CRV*ZIARENKO BOGUSLAW    DUBLIN       IE,-4.2,expenses,1,1
+838,2024-08-15,CRV*EURO SKLEP BEDZIN    DUBLIN       IE,-9.98,expenses,1,1
+839,2024-08-14,Odzywki Katowice - KF    Katowice     PL,-50,expenses,1,7
+840,2024-08-14,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-4.2,expenses,1,1
+841,2024-08-14,Rella                    Czeladz      PL,-39.99,expenses,1,1
+842,2024-08-14,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-6,expenses,1,1
+843,2024-08-14,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-20.28,expenses,1,1
+844,2024-08-14,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-84.22,expenses,1,1
+845,2024-08-14,INTERSPORT POLSKA        KATOWICE     PL,-59.99,expenses,1,10
+846,2024-08-14,EURO SKLEP               BEDZIN       PL,-14.98,expenses,1,1
+847,2024-08-13,EURO SKLEP               BEDZIN       PL,-13.96,expenses,1,1
+848,2024-08-12,CRV*SKL.WIELOBRANZ MIS   DUBLIN       IE,-28.7,expenses,1,1
+849,2024-08-12,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-62.42,expenses,1,1
+850,2024-08-12,CRV*ENJOY DOMINIKA PIE   DUBLIN       IE,-13.37,expenses,1,1
+851,2024-08-12,HoYoverse                SINGAPORE    SG,-21.15,expenses,1,2
+852,2024-08-11,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-28.6,expenses,1,1
+853,2024-08-11,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-12.2,expenses,1,1
+854,2024-08-11,EURO SKLEP               BEDZIN       PL,-19.37,expenses,1,1
+855,2024-08-11,ZABKA Z1692 K.1          DABROWA GORNIPL,-2.8,expenses,1,1
+856,2024-08-10,Sklep Ogolnospozywczy    Myszkow      PL,-10.04,expenses,1,1
+857,2024-08-10,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-8.1,expenses,1,1
+858,2024-08-10,EURO SKLEP               BEDZIN       PL,-3.99,expenses,1,1
+859,2024-08-09,AUTO EKO GAZ Sp.J.       Czeladz      PL,-101.37,expenses,1,1
+860,2024-08-09,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-50.53,expenses,1,1
+861,2024-08-08,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-4.2,expenses,1,1
+862,2024-08-08,INTER CARS SA PIE        PIEKARY SLASKPL,-82.46,expenses,1,3
+863,2024-08-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-36.25,expenses,1,1
+864,2024-08-08,ZABKA ZC233 K.1          BEDZIN       PL,-21.59,expenses,1,1
+865,2024-08-08,SPŁATA-0101865644 PAN STASIAK ADRIAN,2967.93,expenses,1,6
+866,2024-08-08,SPŁATA-0101865644 PAN STASIAK ADRIAN,4386.63,expenses,1,6
+867,2024-08-07,Stacja Paliw AVIA 308    Czerniewice  PL,-113.24,expenses,1,3
+868,2024-08-07,CARREFOUR HIPERMARKET    WARSZAWA     PL,-11.17,expenses,1,1
+869,2024-08-07,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-55.89,expenses,1,1
+870,2024-08-07,ZABKA ZC007 K.1          BYTOM        PL,-11.98,expenses,1,1
+871,2024-08-06,ORLEN STACJA NR 4423     Mikolajki    PL,-118.46,expenses,1,3
+872,2024-08-06,MCKW ZAMEK RYN SP. Z   RYN          PL,-30,expenses,1,4
+873,2024-08-06,JMP S.A. BIEDRONKA 286   MIKOLAJKI    PL,-15.7,expenses,1,1
+874,2024-08-06,JMP S.A. BIEDRONKA 286   MIKOLAJKI    PL,-16.56,expenses,1,1
+875,2024-08-05,Fundacja Sankt. 4        Swieta Lipka PL,-6,expenses,1,2
+876,2024-08-05,Bunkry Mamerki   63445   Przystan     PL,-56,expenses,1,2
+877,2024-08-05,OEH-P  WILCZY SZANIEC    Ketrzyn      PL,-50,expenses,1,2
+878,2024-08-05,SKLEP RODZINNY           KETRZYN      PL,-18.5,expenses,1,2
+879,2024-08-05,JMP S.A. BIEDRONKA 286   MIKOLAJKI    PL,-26.17,expenses,1,1
+880,2024-08-05,JMP S.A. BIEDRONKA 175   KETRZYN      PL,-14.7,expenses,1,1
+881,2024-08-05,JMP S.A. BIEDRONKA 286   MIKOLAJKI    PL,-21.68,expenses,1,1
+882,2024-08-05,JMP S.A. BIEDRONKA 286   MIKOLAJKI    PL,-77.1,expenses,1,1
+883,2024-08-05,TOWARZYSZENIE MUZEUM 3   LIPIE        PL,-65,expenses,1,2
+884,2024-08-04,RESTAURACJA ADAMSKI W    Ukta         PL,-100,expenses,1,1
+885,2024-08-04,ORLEN STACJA NR 4423     Mikolajki    PL,-17.07,expenses,1,3
+886,2024-08-04,CRV*ORLEN STACJA NR 44   DUBLIN       IE,-6.19,expenses,1,3
+887,2024-08-04,LODY BONANO              PIECKI       PL,-47,expenses,1,1
+888,2024-08-03,MUZEUM KONSTANTEGO I 0   Pranie       PL,-30,expenses,1,2
+889,2024-08-03,JMP S.A. BIEDRONKA 286   MIKOLAJKI    PL,-20.98,expenses,1,1
+890,2024-08-03,JMP S.A. BIEDRONKA 286   MIKOLAJKI    PL,-125.98,expenses,1,1
+891,2024-08-03,STACJA PALIW A. ZAPOLS   RUCIANE-NIDA PL,-80.48,expenses,1,3
+892,2024-08-02,AUTO EKO GAZ Sp.J.       Czeladz      PL,-138.31,expenses,1,1
+893,2024-08-02,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-46.3,expenses,1,1
+894,2024-08-02,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-8.4,expenses,1,1
+895,2024-08-02,MYJNIA                   WOJKOWICE    PL,-15,expenses,1,3
+896,2024-08-02,MYJNIA                   WOJKOWICE    PL,-2,expenses,1,3
+897,2024-08-02,MYJNIA                   WOJKOWICE    PL,-2,expenses,1,3
+898,2024-08-02,MYJNIA                   WOJKOWICE    PL,-2,expenses,1,3
+899,2024-08-02,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-41.59,expenses,1,1
+900,2024-08-02,EURO SKLEP               BEDZIN       PL,-66.3,expenses,1,1
+901,2024-08-02,EURO SKLEP               BEDZIN       PL,-25.67,expenses,1,1
+902,2024-08-02,MOL SF396 K.3            EMILIANOW    PL,-129.47,expenses,1,3
+903,2024-08-02,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-17.48,expenses,1,1
+904,2024-08-01,EC*mPay aplikacja        Warszawa     PL,-2,expenses,1,4
+905,2024-08-01,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-19.9,expenses,1,1
+906,2024-08-01,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-77.65,expenses,1,1
+907,2024-08-01,ZABKA Z7090 K.1          SOSNOWIEC    PL,-35.19,expenses,1,1
+908,2024-07-31,Deichmann-Obuwie Sp.z.   Czeladz      PL,-214.98,expenses,1,10
+909,2024-07-31,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-11.2,expenses,1,1
+910,2024-07-31,LIDL BEDZIN              Bedzin       PL,-48.02,expenses,1,1
+911,2024-07-31,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-20.5,expenses,1,1
+912,2024-07-31,Rella                    Czeladz      PL,-91,expenses,1,1
+913,2024-07-31,CCC                      Czeladz      PL,-245.98,expenses,1,10
+914,2024-07-31,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-30.4,expenses,1,1
+915,2024-07-31,NEW YORKER SKLEP         CZELADZ      PL,-89.9,expenses,1,10
+916,2024-07-30,Spotify P2E22FEA10       Stockholm    SE,-23.99,expenses,1,2
+917,2024-07-30,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-4.18,expenses,1,1
+918,2024-07-30,ZABKA Z4089 K.1          PIEKARY SLASKPL,-17.49,expenses,1,1
+919,2024-07-30,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-10.55,expenses,1,1
+920,2024-07-29,WERA MAGDALENA BI61438   Dabrowa GorniPL,-29.5,expenses,1,4
+921,2024-07-29,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-41.32,expenses,1,1
+922,2024-07-29,EURO SKLEP               BEDZIN       PL,-52.96,expenses,1,1
+923,2024-07-29,ZIARENKO BOGUSLAW ZWIE   Ostrowy nad OPL,-48,expenses,1,1
+924,2024-07-29,AUTO EKO GAZ Sp.J.       Czeladz      PL,-107.34,expenses,1,1
+925,2024-07-29,Rella                    Czeladz      PL,-19.33,expenses,1,1
+926,2024-07-28,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-8.5,expenses,1,1
+927,2024-07-28,EURO SKLEP               BEDZIN       PL,-72.33,expenses,1,1
+928,2024-07-27,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-29.4,expenses,1,1
+929,2024-07-26,CRV*JMP S.A. BIEDRONKA   DUBLIN       IE,-108.3,expenses,1,1
+930,2024-07-25,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-18.25,expenses,1,1
+931,2024-07-25,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-24.97,expenses,1,1
+932,2024-07-25,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-24.16,expenses,1,1
+933,2024-07-25,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-4.99,expenses,1,1
+934,2024-07-24,ZABKA Z7090 K.1          SOSNOWIEC    PL,-12.4,expenses,1,1
+935,2024-07-23,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-4.6,expenses,1,1
+936,2024-07-23,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-32.5,expenses,1,1
+937,2024-07-23,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-14.3,expenses,1,1
+938,2024-07-23,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-14.97,expenses,1,1
+939,2024-07-23,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-18.31,expenses,1,1
+940,2024-07-22,Piekarnia - TRADYCJA     Piekary SlaskPL,-7.85,expenses,1,1
+941,2024-07-22,EKSPRES SERWIS 01        Czeladz      PL,-22,expenses,1,4
+942,2024-07-22,ROSSMANN 01              Czeladz      PL,-9.98,expenses,1,7
+943,2024-07-22,Rella                    Czeladz      PL,-88.86,expenses,1,1
+944,2024-07-22,GRYFNO PIEKARNIA         PIEKARY SLASKPL,-3.3,expenses,1,1
+945,2024-07-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-9.67,expenses,1,1
+946,2024-07-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-23.97,expenses,1,1
+947,2024-07-20,AUTO EKO GAZ Sp.J.       Czeladz      PL,-101.98,expenses,1,1
+948,2024-07-20,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-32.34,expenses,1,1
+949,2024-07-20,MARKET OBI 064           CZELADZ      PL,-529,expenses,1,9
+950,2024-07-20,MARKET OBI 064           CZELADZ      PL,-46.97,expenses,1,9
+951,2024-07-19,Stacja Paliw AVIA 300    KONOPISKA    PL,-21.5,expenses,1,3
+952,2024-07-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-21.13,expenses,1,1
+953,2024-07-19,JMP S.A. BIEDRONKA 526   SOSNOWIEC    PL,-63.85,expenses,1,1
+954,2024-07-19,RATA KAPITAŁOWA KOMFORT,-88.6,expenses,1,5
+955,2024-07-19,KOMFORT  RATA ODSETKOWA,-17.85,expenses,1,5
+956,2024-07-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-33.16,expenses,1,1
+957,2024-07-16,MARLENA LABEDZKA 13826   Wojkowice    PL,-42,expenses,1,4
+958,2024-07-16,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-46.54,expenses,1,1
+959,2024-07-15,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-16.4,expenses,1,1
+960,2024-07-15,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-18.65,expenses,1,1
+961,2024-07-14,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-31.4,expenses,1,1
+962,2024-07-14,AUTO EKO GAZ Sp.J.       Czeladz      PL,-92.92,expenses,1,1
+963,2024-07-13,PAULINA FREJOWSKA PAN    Bedzin       PL,-30,expenses,1,1
+964,2024-07-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-47.99,expenses,1,1
+965,2024-07-11,AUCHAN POLSKA SP. Z  0   Czestochowa PPL,-35.31,expenses,1,1
+966,2024-07-11,AUCHAN POLSKA SP. Z  0   Czestochowa PPL,-15.99,expenses,1,1
+967,2024-07-10,pakietyoksystem.pl       Warszawa     PL,1,expenses,1,2
+968,2024-07-10,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-5.6,expenses,1,1
+969,2024-07-10,pakietyoksystem.pl       Warszawa     PL,-1,expenses,1,2
+970,2024-07-10,pakietyoksystem.pl       Warszawa     PL,-72,expenses,1,2
+971,2024-07-10,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-78.98,expenses,1,1
+972,2024-07-09,SPŁATA-0101865644 PAN STASIAK ADRIAN,2269.35,expenses,1,6
+973,2024-07-09,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-34.02,expenses,1,1
+974,2024-07-09,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL,-5.49,expenses,1,1
+975,2024-07-09,HoYoverse                SINGAPORE    SG,-21.17,expenses,1,2
+976,2024-07-09,HoYoverse                SINGAPORE    SG,-21.17,expenses,1,2
+977,2024-07-08,EC*mPay aplikacja        Warszawa     PL,-2,expenses,1,4
+978,2024-07-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-54.96,expenses,1,1
+979,2024-07-07,SKL.WIELOBRANZ MISIEK    BEDZIN       PL,-23.2,expenses,1,1
+980,2024-07-07,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL,-68.2,expenses,1,1
+981,2024-07-07,EURO SKLEP               BEDZIN       PL,-55.81,expenses,1,1
+982,2024-07-07,EURO SKLEP               BEDZIN       PL,-13.77,expenses,1,1
+983,2024-07-07,ZABKA Z6382 K.1          BEDZIN       PL,-26.09,expenses,1,1
+984,2025-01-28,Jasna 1/lok.421     -    Warszawa     PL,-6.6,expenses,1,1
+985,2025-01-28,Jasna 1/lok.421     -    Warszawa     PL,-6.6,expenses,1,1
+986,2025-01-28,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-4.6,expenses,1,1
+987,2025-01-28,ZABKA Z4089 K.1          PIEKARY SLASKPL G3356,-39.37,expenses,1,1
+988,2025-01-27,Jasna 1/lok.421     -    Warszawa     PL,-6.6,expenses,1,1
+989,2025-01-27,ZABKA Z4089 K.1          PIEKARY SLASKPL G3356,-29.78,expenses,1,1
+990,2025-01-27,ZABKA Z4089 K.2          PIEKARY SLASKPL G3356,-10.7,expenses,1,1
+991,2025-01-27,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-8.17,expenses,1,1
+992,2025-01-26,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-5.6,expenses,1,1
+993,2025-01-26,LIDL GRODZIECKA          Czeladz      PL G3356,-80.63,expenses,1,1
+994,2025-01-26,pakietyoksystem.pl       Warszawa     PL,-72,expenses,1,2
+995,2025-01-25,Kasa Biletowa nr 161     Bedzin       PL G3356,-7.8,expenses,1,4
+996,2025-01-25,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-22.3,expenses,1,1
+997,2025-01-25,ZABKA Z0733 K.1          BEDZIN       PL G3356,-3.6,expenses,1,1
+998,2025-01-25,ZABKA ZC773 K.1          BEDZIN       PL G3356,-43.46,expenses,1,1
+999,2025-01-25,AUTOMAT BILETOWY 0107    KATOWICE     PL G3356,-22.7,expenses,1,4
+1000,2025-01-24,Jasna 1/lok.421     -    Warszawa     PL,-6.6,expenses,1,1
+1001,2025-01-24,ZABKA Z4089 K.1          PIEKARY SLASKPL G3356,-39.97,expenses,1,1
+1002,2025-01-24,ZABKA Z4089 K.1          PIEKARY SLASKPL G3356,-12.99,expenses,1,1
+1003,2025-01-23,Jasna 1/lok.421     -    Warszawa     PL,-6.6,expenses,1,1
+1004,2025-01-23,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-9.8,expenses,1,1
+1005,2025-01-23,ZABKA Z4089 K.1          PIEKARY SLASKPL G3356,-23.98,expenses,1,1
+1006,2025-01-23,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-6.24,expenses,1,1
+1007,2025-01-22,Jasna 1/lok.421     -    Warszawa     PL,-6.6,expenses,1,1
+1008,2025-01-22,ZABKA Z4089 K.1          PIEKARY SLASKPL G3356,-33.67,expenses,1,1
+1009,2025-01-21,ZABKA Z4089 K.1          PIEKARY SLASKPL G3356,-23.98,expenses,1,1
+1010,2025-01-21,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-7.34,expenses,1,1
+1011,2025-01-20,EURO SKLEP               BEDZIN       PL G3356,-20.05,expenses,1,1
+1012,2025-01-19,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-111.18,expenses,1,3
+1013,2025-01-19,PIEKARNIA CIASTKARNI 0   Czeladz      PL G3356,-17.9,expenses,1,1
+1014,2025-01-19,JT ART SP Z O O          Myslowice    PL G3356,-110,expenses,1,1
+1015,2025-01-19,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1016,2025-01-19,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1017,2025-01-19,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1018,2025-01-19,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1019,2025-01-19,MYJNIA                   WOJKOWICE    PL G3356,-20,expenses,1,3
+1020,2025-01-19,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1021,2025-01-19,PANI FOREMKA             MYSLOWICE    PL G3356,-24,expenses,1,1
+1022,2025-01-18,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-14,expenses,1,1
+1023,2025-01-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-7.48,expenses,1,1
+1024,2025-01-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-55.43,expenses,1,1
+1025,2025-01-18,MARKET OBI 064           CZELADZ      PL G3356,-100.98,expenses,1,9
+1026,2025-01-17,OLIMP            57398   SwietochlowicPL G3356,-28,expenses,1,1
+1027,2025-01-17,RATA KAPITAŁOWA KOMFORT,-97.11,expenses,1,5
+1028,2025-01-17,KOMFORT  RATA ODSETKOWA,-9.34,expenses,1,5
+1029,2025-01-16,MARLENA LABEDZKA 13826   Wojkowice    PL G3356,-47,expenses,1,4
+1030,2025-01-16,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-5.57,expenses,1,1
+1031,2025-01-15,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-93.86,expenses,1,3
+1032,2025-01-14,LIDL GRODZIECKA          Czeladz      PL G3356,-34.24,expenses,1,1
+1033,2025-01-14,A444 Wojkowice           Wojkowice    PL G3356,-48.3,expenses,1,3
+1034,2025-01-14,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-36.57,expenses,1,1
+1035,2025-01-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-25.79,expenses,1,1
+1036,2025-01-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+1037,2025-01-12,ZABKA Z6382 K.1          BEDZIN       PL G3356,-14.19,expenses,1,1
+1038,2025-01-12,ZABKA Z0733 K.1          BEDZIN       PL G3356,-23.99,expenses,1,1
+1039,2025-01-12,MPAY SA             -    Warszawa     PL,-5.2,expenses,1,2
+1040,2025-01-11,SKLEP LEWIATAN LODYGO    LODYGOWICE   PL G3356,-16.99,expenses,1,1
+1041,2025-01-11,Kluboczajownia Te28870   Katowice     PL G3356,-14,expenses,1,1
+1042,2025-01-11,SCHRONISKO GORSKIE PTT   WILKOWICE    PL,-16,expenses,1,2
+1043,2025-01-11,ZABKA Z0733 K.1          BEDZIN       PL G3356,-12.98,expenses,1,1
+1044,2025-01-11,ZABKA ZC233 K.1          BEDZIN       PL G3356,-38.38,expenses,1,1
+1045,2025-01-11,AUTOMAT BILETOWY 0105    KATOWICE     PL G3356,-7.8,expenses,1,4
+1046,2025-01-10,SPŁATA-0101865644 PAN STASIAK ADRIAN,3274.38,expenses,1,6
+1047,2025-01-10,DECATHLON SOSNOWIEC 01   Sosnowiec    PL G3356,-179.98,expenses,1,10
+1048,2025-01-10,Rella                    Czeladz      PL G3356,-61.21,expenses,1,1
+1049,2025-01-10,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-34.21,expenses,1,1
+1050,2025-01-09,LIDL GRODZIECKA          Czeladz      PL G3356,-19.42,expenses,1,1
+1051,2025-01-09,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-108.03,expenses,1,3
+1052,2025-01-09,CARREFOUR CHORZOW        CHORZOW      PL G3356,-19.69,expenses,1,1
+1053,2025-01-09,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-49.1,expenses,1,1
+1054,2025-01-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1055,2025-01-07,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-44.19,expenses,1,1
+1056,2025-01-07,ZABKA ZC233 K.2          BEDZIN       PL G3356,-5.5,expenses,1,1
+1057,2025-01-04,LIDL GRODZIECKA          Czeladz      PL G3356,-11.57,expenses,1,1
+1058,2025-01-04,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-97,expenses,1,3
+1059,2025-01-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-46.69,expenses,1,1
+1060,2025-01-04,JMP S.A. BIEDRONKA 322   CZESTOCHOWA  PL G3356,-47.01,expenses,1,1
+1061,2025-01-04,JMP S.A. BIEDRONKA 322   CZESTOCHOWA  PL G3356,-4.44,expenses,1,1
+1062,2025-01-03,APTEKA                   PIEKARY SLASKPL G3356,-17.6,expenses,1,7
+1063,2025-01-03,H.DIAMENT ARSENAL PALA   CHORZOW      PL G3356,-5,expenses,1,2
+1064,2025-01-02,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-2.3,expenses,1,1
+1065,2025-01-02,JMP S.A. BIEDRONKA 407   BYTOM        PL G3356,-10.49,expenses,1,1
+1066,2025-01-01,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-99.94,expenses,1,3
+1067,2025-01-01,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1068,2025-01-01,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1069,2025-01-01,CINEMA CITY BYTOM        BYTOM        PL G3356,-27.9,expenses,1,2
+1070,2025-01-29,Jasna 1/lok.421     -    Warszawa     PL,-6.6,expenses,1,1
+1071,2025-01-29,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-173.98,expenses,1,3
+1072,2025-01-29,DELIKATESY SLAWOMIR  0   Bytom        PL G3356,-1.1,expenses,1,1
+1073,2025-01-29,JMP S.A. BIEDRONKA 233   BEDZIN       PL G3356,-9.77,expenses,1,1
+1074,2025-01-29,JMP S.A. BIEDRONKA 762   BYTOM        PL G3356,-10.02,expenses,1,1
+1075,2025-01-29,ZABKA Z4215 K.1          BEDZIN       PL G3356,-25.26,expenses,1,1
+1076,2025-01-30,Jasna 1/lok.421     -    Warszawa     PL,-4.2,expenses,1,1
+1077,2025-01-30,PIEKARNIA CIASTKARNI 0   Czeladz      PL G3356,-12.9,expenses,1,1
+1078,2025-01-30,Przedsiebiorstwo Wielo   Bytom        PL,-230,expenses,1,3
+1079,2025-01-30,Spotify P33A73301F       Stockholm    SE,-23.99,expenses,1,2
+1080,2025-02-03,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-120.04,expenses,1,3
+1081,2025-02-03,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-22.74,expenses,1,1
+1082,2025-02-03,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-40.66,expenses,1,1
+1083,2025-02-03,EURO SKLEP               BEDZIN       PL G3356,-14.86,expenses,1,1
+1084,2025-02-01,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-49.06,expenses,1,1
+1085,2025-01-31,PIEKARNIA CIASTKARNIA    Czeladz      PL G3356,-5.9,expenses,1,1
+1086,2025-02-04,Jasna 1/lok.421     -    Warszawa     PL,-2,expenses,1,1
+1087,2025-02-04,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-51.94,expenses,1,3
+1088,2025-02-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-21.69,expenses,1,1
+1089,2025-02-04,ZABKA ZC233 K.1          BEDZIN       PL G3356,-32.96,expenses,1,1
+1090,2025-02-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-30.29,expenses,1,1
+1091,2025-02-12,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-94.76,expenses,1,3
+1092,2025-02-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+1093,2025-02-12,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-20.59,expenses,1,1
+1094,2025-02-11,ZABKA Z6382 K.1          BEDZIN       PL G3356,-17.69,expenses,1,1
+1095,2025-02-10,ZABKA ZC233 K.1          BEDZIN       PL G3356,-12.9,expenses,1,1
+1096,2025-02-08,KAUFLAND                 Bedzin       PL G3356,-10.65,expenses,1,1
+1097,2025-02-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-2.2,expenses,1,1
+1098,2025-02-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-48.03,expenses,1,1
+1099,2025-02-08,KIK TEXTIL SP. Z O.O.    BEDZIN       PL G3356,-10,expenses,1,10
+1100,2025-02-08,EURO SKLEP               BEDZIN       PL G3356,-3.89,expenses,1,1
+1101,2025-02-07,SPŁATA-0101865644 PAN STASIAK ADRIAN,3039.87,expenses,1,6
+1102,2025-02-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1103,2025-02-06,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-15.49,expenses,1,1
+1104,2025-02-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-30.29,expenses,1,1
+1105,2025-02-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-13.27,expenses,1,1
+1106,2025-02-17,LIDL GRODZIECKA          Czeladz      PL G3356,-15.75,expenses,1,1
+1107,2025-02-17,JUBILER                  BYTOM        PL G3356,-71,expenses,1,10
+1108,2025-02-16,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-11.4,expenses,1,1
+1109,2025-02-16,ZABKA ZC233 K.1          BEDZIN       PL G3356,-29.29,expenses,1,1
+1110,2025-02-14,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-8.27,expenses,1,1
+1111,2025-02-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-13.27,expenses,1,1
+1112,2025-02-20,LIDL GRODZIECKA          Czeladz      PL G3356,-20.34,expenses,1,1
+1113,2025-02-20,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-115.66,expenses,1,3
+1114,2025-02-20,AUTOMAT                  WARSZAWA     PL G3356,-3,expenses,1,4
+1115,2025-02-20,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-7.98,expenses,1,1
+1116,2025-02-19,LIDL GRODZIECKA          Czeladz      PL G3356,-18.27,expenses,1,1
+1117,2025-02-19,CIRCLE K CZELADZ,        CZELADZ      PL G3356,-59.99,expenses,1,3
+1118,2025-02-19,AUTOMAT                  WARSZAWA     PL G3356,-3,expenses,1,4
+1119,2025-02-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-14.99,expenses,1,1
+1120,2025-02-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-32.32,expenses,1,1
+1121,2025-02-19,HOTELE DIAMENT S.A.      RUDA SLASKA  PL G3356,-5,expenses,1,2
+1122,2025-02-19,JUBILER                  BYTOM        PL G3356,-120,expenses,1,10
+1123,2025-02-19,RATA KAPITAŁOWA KOMFORT,-98.61,expenses,1,5
+1124,2025-02-19,KOMFORT  RATA ODSETKOWA,-7.84,expenses,1,5
+1125,2025-02-18,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-37.38,expenses,1,1
+1126,2025-03-03,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-64.37,expenses,1,1
+1127,2025-02-28,Spotify P3477A581D       Stockholm    SE,-23.99,expenses,1,2
+1128,2025-02-28,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-61.75,expenses,1,1
+1129,2025-02-27,LIDL GRODZIECKA          Czeladz      PL G3356,-27.17,expenses,1,1
+1130,2025-02-27,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-11.37,expenses,1,1
+1131,2025-02-26,pakietyoksystem.pl       Warszawa     PL,-72,expenses,1,2
+1132,2025-02-26,ZABKA ZC070 K.1          BEDZIN       PL G3356,-5.98,expenses,1,1
+1133,2025-02-26,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-8.09,expenses,1,1
+1134,2025-02-26,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-10.01,expenses,1,1
+1135,2025-02-25,LIDL GRODZIECKA          Czeladz      PL G3356,-7.14,expenses,1,1
+1136,2025-02-25,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-107.73,expenses,1,3
+1137,2025-02-24,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-22.74,expenses,1,1
+1138,2025-02-24,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-20.48,expenses,1,1
+1139,2025-02-24,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-47.19,expenses,1,1
+1140,2025-02-23,BP-ARKI 457 TAAS         BYTOM        PL G3356,-12.38,expenses,1,3
+1141,2025-02-23,ZABKA ZC070 K.1          BEDZIN       PL G3356,-21.4,expenses,1,1
+1142,2025-02-23,ZABKA ZC007 K.1          BYTOM        PL G3356,-42.98,expenses,1,1
+1143,2025-02-22,LIDL 2218                Bytom        PL G3356,-59.98,expenses,1,1
+1144,2025-03-07,SPŁATA-0101865644 PAN STASIAK ADRIAN,2575.26,expenses,1,6
+1145,2025-03-06,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-45.3,expenses,1,1
+1146,2025-03-06,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-19.8,expenses,1,1
+1147,2025-03-06,EURO SKLEP               BEDZIN       PL G3356,-12.98,expenses,1,1
+1148,2025-03-04,A444 Wojkowice           Wojkowice    PL G3356,-8.89,expenses,1,3
+1149,2025-03-04,PEPCO 110908 WOJKOWICE   WOJKOWICE    PL G3356,-10,expenses,1,10
+1150,2025-03-04,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-12.79,expenses,1,1
+1151,2025-03-12,BookBeat b6a479ba95a0    Stockholm    SE,-29.99,expenses,1,2
+1152,2025-03-11,LIDL GRODZIECKA          Czeladz      PL G3356,-30.52,expenses,1,1
+1153,2025-03-10,A444 Wojkowice           Wojkowice    PL G3356,-76.69,expenses,1,3
+1154,2025-03-10,AUTOMAT                  WARSZAWA     PL G3356,-3,expenses,1,4
+1155,2025-03-10,PEPCO 110908 WOJKOWICE   WOJKOWICE    PL G3356,-75,expenses,1,10
+1156,2025-03-10,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-14.99,expenses,1,1
+1157,2025-03-10,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-119.99,expenses,1,1
+1158,2025-03-09,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-11.2,expenses,1,1
+1159,2025-03-09,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-20.35,expenses,1,1
+1160,2025-03-09,EURO SKLEP               BEDZIN       PL G3356,-25.61,expenses,1,1
+1161,2025-03-09,ZABKA ZD101 K.1          SIEMIANOWICE PL G3356,-19.88,expenses,1,1
+1162,2025-03-08,FHU KAROLINA             Skoczow      PL G3356,-28,expenses,1,1
+1163,2025-03-08,KOLEJE SLASKIE SP. Z     KATOWICE     PL G3356,-8.4,expenses,1,2
+1164,2025-03-08,KOLEJE SLASKIE SP. Z     KATOWICE     PL G3356,-8.4,expenses,1,2
+1165,2025-03-08,ZABKA Z0733 K.1          BEDZIN       PL G3356,-11.99,expenses,1,1
+1166,2025-03-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1167,2025-03-07,MYJNIA                   WOJKOWICE    PL G3356,-20,expenses,1,3
+1168,2025-03-07,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-35.96,expenses,1,1
+1169,2025-03-07,PREZERO ARENA GLIWICE    GLIWICE      PL G3356,-10,expenses,1,2
+1170,2025-03-23,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-21.3,expenses,1,1
+1171,2025-03-23,EURO SKLEP               BEDZIN       PL G3356,-45.73,expenses,1,1
+1172,2025-03-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-116.81,expenses,1,1
+1173,2025-03-21,Rella                    Czeladz      PL,-237.91,expenses,1,1
+1174,2025-03-21,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-105.58,expenses,1,3
+1175,2025-03-21,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-56.04,expenses,1,1
+1176,2025-03-21,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-11.37,expenses,1,1
+1177,2025-03-19,MARLENA LABEDZKA 13826   Wojkowice    PL G3356,-47,expenses,1,4
+1178,2025-03-19,LIDL GRODZIECKA          Czeladz      PL G3356,-9.58,expenses,1,1
+1179,2025-03-19,RATA KAPITAŁOWA KOMFORT,-100.13,expenses,1,5
+1180,2025-03-19,KOMFORT  RATA ODSETKOWA,-6.32,expenses,1,5
+1181,2025-03-18,LIDL GRODZIECKA          Czeladz      PL G3356,-8.12,expenses,1,1
+1182,2025-03-18,Rella                    Czeladz      PL G3356,-113.68,expenses,1,1
+1183,2025-03-18,Allegro                  Poznan       PL,-180.64,expenses,1,8
+1184,2025-03-18,CENTRUM STOMAT. ESTETI   DAB. GORNICZAPL G3356,-150,expenses,1,7
+1185,2025-03-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-10.98,expenses,1,1
+1186,2025-03-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-33.16,expenses,1,1
+1187,2025-03-16,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-112.72,expenses,1,3
+1188,2025-03-16,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-25.65,expenses,1,1
+1189,2025-03-16,MYJNIA                   WOJKOWICE    PL G3356,-20,expenses,1,3
+1190,2025-03-16,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1191,2025-03-16,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1192,2025-03-15,Centrum Kato     04840   Katowice     PL G3356,-26,expenses,1,2
+1193,2025-03-15,KOLEJE SLASKIE SP. Z     KATOWICE     PL G3356,-17.8,expenses,1,2
+1194,2025-03-15,ZABKA ZA714 K.1          BEDZIN       PL G3356,-2.4,expenses,1,1
+1195,2025-03-15,ZABKA Z5040 K.1          BEDZIN       PL G3356,-18.48,expenses,1,1
+1196,2025-03-15,MPAY-Jasna 1/lok.421-    Warszawa     PL,-6.6,expenses,1,2
+1197,2025-03-15,MPAY-Jasna 1/lok.421-    Warszawa     PL,-4.2,expenses,1,2
+1198,2025-03-14,LIDL 2218                Bytom        PL G3356,-106.14,expenses,1,1
+1199,2025-03-14,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-43.9,expenses,1,1
+1200,2025-03-14,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-14.36,expenses,1,1
+1201,2025-03-13,Star Kebab Wojkowice     Wojkowice    PL G3356,-28,expenses,1,1
+1202,2025-03-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-21.53,expenses,1,1
+1203,2025-03-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+1204,2025-03-12,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-32.64,expenses,1,1
+1205,2025-03-12,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-24.01,expenses,1,1
+1206,2025-04-01,MPAY-Jasna 1/lok.421-    Warszawa     PL,-2,expenses,1,2
+1207,2025-04-01,LIDL GRODZIECKA          Czeladz      PL G3356,-43.41,expenses,1,1
+1208,2025-04-01,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-20.23,expenses,1,1
+1209,2025-03-31,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-23.41,expenses,1,1
+1210,2025-03-31,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-21.21,expenses,1,1
+1211,2025-03-30,Spotify P3569C9B71       Stockholm    SE,-23.99,expenses,1,2
+1212,2025-03-29,JMP S.A. BIEDRONKA 333   PIOTRKOW TRYBPL G3356,-56.3,expenses,1,1
+1213,2025-03-28,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-56.87,expenses,1,1
+1214,2025-03-27,MPAY-Jasna 1/lok.421-    Warszawa     PL,-13,expenses,1,2
+1215,2025-03-27,PIEKARNIA CIASTKARNI 0   Wojkowice    PL G3356,-6.2,expenses,1,1
+1216,2025-03-27,Anna Murawska            Bytom        PL G3356,-66,expenses,1,2
+1217,2025-03-27,ZABKA Z6382 K.1          BEDZIN       PL G3356,-11.69,expenses,1,1
+1218,2025-03-26,pakietyoksystem.pl       Warszawa     PL,-72,expenses,1,2
+1219,2025-03-26,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-40.96,expenses,1,1
+1220,2025-03-26,JMP S.A. BIEDRONKA 453   WOJKOWICE    PL G3356,-8.47,expenses,1,1
+1221,2025-03-26,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-9.98,expenses,1,1
+1222,2025-03-25,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-14.76,expenses,1,1
+1223,2025-03-25,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-88.95,expenses,1,3
+1224,2025-03-25,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-100.01,expenses,1,3
+1225,2025-03-24,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-52.6,expenses,1,1
+1226,2025-03-24,ZABKA Z4089 K.2          PIEKARY SLASKPL G3356,-12.8,expenses,1,1
+1227,2025-03-24,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-26.36,expenses,1,1
+1228,2025-04-03,JMP S.A. BIEDRONKA 389   BEDZIN       PL G3356,-13.37,expenses,1,1
+1229,2025-04-03,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-12.85,expenses,1,1
+1230,2025-04-03,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-25.91,expenses,1,1
+1231,2025-04-02,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-8.34,expenses,1,1
+1232,2025-08-06,SPŁATA-0101865644 PAN STASIAK ADRIAN,745.21,expenses,1,6
+1233,2025-08-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-17.84,expenses,1,1
+1234,2025-08-05,IKEA Katowice            Katowice     PL G3356,-69.97,expenses,1,2
+1235,2025-08-04,Temu.com                 INTERNET     IE,-40.63,expenses,1,2
+1236,2025-08-04,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-36.61,expenses,1,1
+1237,2025-08-03,LI LONG RESTAURACJA      BYTOM        PL G3356,-106.7,expenses,1,2
+1238,2025-08-03,ZABKA ZC007 K.1          BYTOM        PL G3356,-27.7,expenses,1,1
+1239,2025-08-03,ORLEN STACJA NR 628      Wojkowice    PL G3356,-18.99,expenses,1,3
+1240,2025-08-03,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-102.26,expenses,1,3
+1241,2025-08-03,ZABKA ZC070 K.1          BEDZIN       PL G3356,-26.17,expenses,1,1
+1242,2025-08-02,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-45.74,expenses,1,1
+1243,2025-08-02,AUTO CZESCI CEZARY KI    BEDZIN       PL G3356,-6.8,expenses,1,3
+1244,2025-08-01,JMP S.A. BIEDRONKA 162   PIEKARY SLASKPL G3356,-9.23,expenses,1,1
+1245,2025-08-01,DUO MEDICA SP ZOO        KATOWICE     PL,-350,expenses,1,4
+1246,2025-07-31,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-32.13,expenses,1,1
+1247,2025-07-30,LIDL GRODZIECKA          Czeladz      PL G3356,-61.17,expenses,1,1
+1248,2025-07-30,Spotify P3911980F4       Stockholm    SE,-23.99,expenses,1,2
+1249,2025-07-30,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-18.05,expenses,1,1
+1250,2025-07-30,ZABKA ZC070 K.1          BEDZIN       PL G3356,-5.99,expenses,1,1
+1251,2025-07-29,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-29.97,expenses,1,1
+1252,2025-07-29,ZABKA Z2135 K.1          GLIWICE      PL G3356,-2.5,expenses,1,1
+1253,2025-07-29,ZABKA ZC070 K.1          BEDZIN       PL G3356,-11.97,expenses,1,1
+1254,2025-07-28,LIDL 2218                Bytom        PL G3356,-18.13,expenses,1,1
+1255,2025-07-28,ROSSMANN 01              Wojkowice    PL G3356,-11.49,expenses,1,7
+1256,2025-07-28,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-102.09,expenses,1,3
+1257,2025-07-28,EKSPRES SERWIS 01        Czeladz      PL G3356,-2,expenses,1,2
+1258,2025-07-28,A444 Wojkowice           Wojkowice    PL G3356,-54.43,expenses,1,3
+1259,2025-07-28,LPP SINSAY 3312537       BYTOM        PL G3356,-3.99,expenses,1,10
+1260,2025-07-28,LPP SINSAY 3312537       BYTOM        PL G3356,-100,expenses,1,10
+1261,2025-07-28,TEDI 7072                CZELADZ      PL G3356,-23.8,expenses,1,10
+1262,2025-07-28,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-23.94,expenses,1,1
+1263,2025-07-27,ZABKA ZB421 K.1          DOBIESZOWICE PL G3356,-29.58,expenses,1,1
+1264,2025-07-27,ZABKA ZC007 K.1          BYTOM        PL G3356,-18.99,expenses,1,1
+1265,2025-07-27,DZIADEK MROZ             GORA SIEWIERSPL G3356,-8,expenses,1,1
+1266,2025-07-26,SKLEP SPOZYWCZY          Hutki        PL G3356,-14.36,expenses,1,1
+1267,2025-07-26,pakietyoksystem.pl       Warszawa     PL,-90,expenses,1,2
+1268,2025-07-25,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-10.25,expenses,1,1
+1269,2025-07-25,A444 Wojkowice           Wojkowice    PL G3356,-13.48,expenses,1,3
+1270,2025-07-25,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-117.18,expenses,1,1
+1271,2025-07-25,TEDI 7313                WOJKOWICE    PL G3356,-18.9,expenses,1,2
+1272,2025-07-24,Rella                    Czeladz      PL G3356,-45.64,expenses,1,1
+1273,2025-07-24,Rella                    Czeladz      PL G3356,-7.99,expenses,1,1
+1274,2025-07-24,PIEKARNIA CIASTKARNI 0   Czeladz      PL G3356,-6.5,expenses,1,1
+1275,2025-07-24,A334 Czeladz             Czeladz      PL G3356,-83.73,expenses,1,1
+1276,2025-07-24,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-41.14,expenses,1,1
+1277,2025-07-23,Rella                    Czeladz      PL G3356,-7.98,expenses,1,1
+1278,2025-07-23,Rella                    Czeladz      PL G3356,-11.89,expenses,1,1
+1279,2025-07-23,MARKET OBI 064           CZELADZ      PL G3356,-68.78,expenses,1,9
+1280,2025-07-23,ZABKA ZC070 K.1          BEDZIN       PL G3356,-29.95,expenses,1,1
+1281,2025-07-23,ZABKA Z4089 K.2          PIEKARY SLASKPL G3356,-11.8,expenses,1,1
+1282,2025-07-22,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1283,2025-07-22,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1284,2025-07-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-34.06,expenses,1,1
+1285,2025-07-22,MARKET OBI 064           CZELADZ      PL G3356,-56.95,expenses,1,9
+1286,2025-07-21,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-73.8,expenses,1,3
+1287,2025-07-21,A334 Czeladz             Czeladz      PL G3356,-6.28,expenses,1,1
+1288,2025-07-21,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-80.26,expenses,1,1
+1289,2025-07-20,ZABKA ZC070 K.1          BEDZIN       PL G3356,-26.27,expenses,1,1
+1290,2025-07-19,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-83.99,expenses,1,3
+1291,2025-07-19,LIDL GRODZIECKA          Czeladz      PL G3356,-68.27,expenses,1,1
+1292,2025-07-19,LIDL TOSZECKA            Gliwice      PL G3356,-5.35,expenses,1,1
+1293,2025-07-19,MYJNIA VIVA INWESTYCJE   PYSKOWICE    PL G3356,-5,expenses,1,3
+1294,2025-07-19,AUTO CZESCI CEZARY KI    BEDZIN       PL G3356,-44,expenses,1,3
+1295,2025-07-19,MARKET OBI 064           CZELADZ      PL G3356,-79.97,expenses,1,9
+1296,2025-07-18,MARLENA LABEDZKA 13826   Wojkowice    PL G3356,-50,expenses,1,4
+1297,2025-07-18,Allegro                  Poznan       PL,-36.49,expenses,1,8
+1298,2025-07-18,A444 Wojkowice           Wojkowice    PL G3356,-16.95,expenses,1,3
+1299,2025-07-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-18.83,expenses,1,1
+1300,2025-07-18,EP*fitmedit              ALMATY       KZ,-23.57,expenses,1,7
+1301,2025-07-18,Allegro                  Poznan       PL,-46.97,expenses,1,8
+1302,2025-07-18,MARKET OBI 064           CZELADZ      PL G3356,-77.38,expenses,1,9
+1303,2025-07-18,APTEKA GRODZIECKA        BEDZIN       PL G3356,-8.59,expenses,1,7
+1304,2025-07-17,CENTRUM MED. WIDUCHOW    KATOWICE     PL G3356,-350,expenses,1,7
+1305,2025-07-17,A334 Czeladz             Czeladz      PL G3356,-97.37,expenses,1,1
+1306,2025-07-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-59.42,expenses,1,1
+1307,2025-07-15,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-6.9,expenses,1,1
+1308,2025-07-15,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-82.59,expenses,1,3
+1309,2025-07-13,ORLEN STACJA NR 628      Wojkowice    PL G3356,-12.98,expenses,1,3
+1310,2025-07-13,Allegro                  Poznan       PL,-61.39,expenses,1,8
+1311,2025-07-13,ZABKA ZC007 K.1          BYTOM        PL G3356,-9.99,expenses,1,1
+1312,2025-07-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+1313,2025-07-10,SPŁATA-0101865644 PAN STASIAK ADRIAN,1995.62,expenses,1,6
+1314,2025-07-10,NETFLIX.COM              NETFLIX.COM  NL,-33,expenses,1,2
+1315,2025-07-10,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-130.2,expenses,1,1
+1316,2025-07-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-119.68,expenses,1,1
+1317,2025-07-07,Rella                    Czeladz      PL G3356,-29.59,expenses,1,1
+1318,2025-07-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1319,2025-07-07,MYJNIA                   SIEWIERZ     PL G3356,-2,expenses,1,3
+1320,2025-07-06,RESTAURACJA POD ZAGLA    Jastrzab     PL G3356,-39,expenses,1,1
+1321,2025-07-06,ZABKA Z9358 K.2          PORAJ        PL G3356,-14.58,expenses,1,1
+1322,2025-07-06,ZABKA ZA278 K.1          PORAJ        PL G3356,-100.98,expenses,1,1
+1323,2025-07-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-122.91,expenses,1,1
+1324,2025-07-05,IKEA Katowice            Katowice     PL,-838,expenses,1,9
+1325,2025-07-04,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-27.4,expenses,1,1
+1326,2025-07-03,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-19,expenses,1,1
+1327,2025-07-03,JMP S.A. BIEDRONKA 154   BEDZIN       PL,-71.71,expenses,1,1
+1328,2025-07-02,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-91.06,expenses,1,3
+1329,2025-07-02,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-76.53,expenses,1,1
+1330,2025-07-01,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-120.02,expenses,1,3
+1331,2025-07-01,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1332,2025-07-01,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1333,2025-07-01,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1334,2025-07-01,MYJNIA                   WOJKOWICE    PL G3356,-5,expenses,1,3
+1335,2025-07-01,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1336,2025-06-30,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-6.9,expenses,1,1
+1337,2025-06-30,Spotify P382668668       Stockholm    SE,-23.99,expenses,1,2
+1338,2025-06-30,EURO SKLEP               BEDZIN       PL G3356,-12.97,expenses,1,1
+1339,2025-06-29,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-121.73,expenses,1,1
+1340,2025-06-28,RoHeRo s.c.              TYCHY        PL G3356,-52,expenses,1,2
+1341,2025-06-28,CHURROS S.C.           Oswiecim     PL G3356,-20,expenses,1,2
+1342,2025-06-26,MPAY-Jasna 1/lok.421..   Warszawa     PL,-6.6,expenses,1,3
+1343,2025-06-26,LIDL GRODZIECKA          Czeladz      PL G3356,-114.37,expenses,1,1
+1344,2025-06-26,pakietyoksystem.pl       Warszawa     PL,-90,expenses,1,2
+1345,2025-06-26,ZABKA Z6382 K.1          BEDZIN       PL G3356,-20.4,expenses,1,1
+1346,2025-06-23,CENTRUM MED. WIDUCHOW    KATOWICE     PL G3356,-350,expenses,1,7
+1347,2025-06-23,LIDL GRODZIECKA          Czeladz      PL,-171.28,expenses,1,1
+1348,2025-06-23,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-83.54,expenses,1,3
+1349,2025-06-23,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-33.65,expenses,1,1
+1350,2025-06-21,ZABKA ZE285 K.1          ZABRZE       PL G3356,-9,expenses,1,1
+1351,2025-06-18,RATA KAPITAŁOWA KOMFORT,-104.85,expenses,1,5
+1352,2025-06-18,KOMFORT  RATA ODSETKOWA,-1.53,expenses,1,5
+1353,2025-06-18,INTEREST,-0.17,expenses,1,1
+1354,2025-06-17,ZABKA ZC070 K.2          BEDZIN       PL G3356,-10.49,expenses,1,1
+1355,2025-06-17,LIDL GRODZIECKA          Czeladz      PL G3356,-131.1,expenses,1,1
+1356,2025-06-17,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-92.3,expenses,1,3
+1357,2025-06-16,Star Kebab Wojkowice     Wojkowice    PL,-56.5,expenses,1,1
+1358,2025-06-16,Allegro                  Poznan       PL,-89.83,expenses,1,8
+1359,2025-06-12,SPŁATA-0101865644 PAN STASIAK ADRIAN,2941.52,expenses,1,6
+1360,2025-06-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+1361,2025-06-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1362,2025-06-03,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-94.15,expenses,1,3
+1363,2025-06-03,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-15.64,expenses,1,1
+1364,2025-06-02,Parking Ruda Slaska      RUDA SLASKA  PL G3356,-6,expenses,1,3
+1365,2025-06-02,Parking Ruda Slaska      RUDA SLASKA  PL G3356,-3,expenses,1,3
+1366,2025-06-02,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-149.64,expenses,1,1
+1367,2025-06-02,ZABKA Z0755 K.1          RUDA SLASKA  PL G3356,-9.2,expenses,1,3
+1368,2025-06-01,MYJNIA                   SIEWIERZ     PL G3356,-2,expenses,1,3
+1369,2025-06-01,MYJNIA                   SIEWIERZ     PL G3356,-2,expenses,1,3
+1370,2025-06-01,MYJNIA                   SIEWIERZ     PL G3356,-5,expenses,1,3
+1371,2025-06-01,MYJNIA                   SIEWIERZ     PL G3356,-2,expenses,1,3
+1372,2025-06-01,EURO SKLEP               BEDZIN       PL G3356,-18.16,expenses,1,1
+1373,2025-05-30,Spotify P3742250BA       Stockholm    SE,-23.99,expenses,1,2
+1374,2025-05-29,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-84.48,expenses,1,1
+1375,2025-05-28,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-184,expenses,1,3
+1376,2025-05-28,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-42.84,expenses,1,1
+1377,2025-05-27,pakietyoksystem.pl       Warszawa     PL,-90,expenses,1,2
+1378,2025-05-26,ORLEN STACJA NR 628      Wojkowice    PL G3356,-18.99,expenses,1,3
+1379,2025-05-25,T2E C-8611A DEPARTURE    ANTALYA      TR G3356,-46.28,expenses,1,13
+1380,2025-05-25,HMS HOST ANTALYA YIYEC   ANTALYA      TR G3356,-12.22,expenses,1,13
+1381,2025-05-25,KONCAK MARKET            ANTALYA      TR G3356,-10.44,expenses,1,13
+1382,2025-05-25,EKONOMI MARKET           ANTALYA      TR G3356,-160.91,expenses,1,13
+1383,2025-05-25,EKONOMI MARKET           ANTALYA      TR G3356,-45.97,expenses,1,13
+1384,2025-05-23,RAVEN OUTDOOR TUR OR     ANTALYA      TR G3356,-23.48,expenses,1,13
+1385,2025-05-23,RAVEN OUTDOOR TUR OR     ANTALYA      TR G3356,-9.39,expenses,1,13
+1386,2025-05-23,SEVDA SEKER              ANTALYA      TR G3356,-314.16,expenses,1,13
+1387,2025-05-22,ISTANBUL TEXTIL          ANTALYA      TR G3356,-44.93,expenses,1,13
+1388,2025-05-22,CUMA KONCAK              ANTALYA      TR G3356,-11.48,expenses,1,13
+1389,2025-05-19,RATA KAPITAŁOWA KOMFORT,-103.15,expenses,1,5
+1390,2025-05-19,KOMFORT  RATA ODSETKOWA,-3.13,expenses,1,5
+1391,2025-05-17,DECATHLON SOSNOWIEC 01   Sosnowiec    PL G3356,-99.98,expenses,1,10
+1392,2025-05-17,AUCHAN POLSKA SP. Z  0   Sosnowiec    PL G3356,-155.85,expenses,1,1
+1393,2025-05-17,PEPCO 1650 PIEKARY SLA   PIEKARY SLASKPL G3356,-25,expenses,1,10
+1394,2025-05-17,KANTOR WYMIANY WALUT     SOSNOWIEC    PL G3356,-16,expenses,1,13
+1395,2025-05-17,JEAN LOUIS DAVID         CZELADZ      PL G3356,-99,expenses,1,10
+1396,2025-05-17,PROWIZJA OD TRANS. GOTÓW,-20,expenses,1,4
+1397,2025-05-16,PILKINGTON AUTOMOTIVE    PIEKARY SLASKPL G3356,-220,expenses,1,3
+1398,2025-05-15,A334 Czeladz             Czeladz      PL G3356,-17.99,expenses,1,1
+1399,2025-05-13,S4S PROMOTION GROUP SP   ORZECH       PL G3356,-72,expenses,1,2
+1400,2025-05-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+1401,2025-05-12,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-37.84,expenses,1,1
+1402,2025-05-12,SKLEP NR 172             GRODKOW      PL G3356,-7.48,expenses,1,1
+1403,2025-05-11,WERA MAGDALENA BI61438   Dabrowa GorniPL G3356,-18,expenses,1,2
+1404,2025-05-11,EURO SKLEP               BEDZIN       PL G3356,-48.81,expenses,1,1
+1405,2025-05-09,SPŁATA-0101865644 PAN STASIAK ADRIAN,2652.16,expenses,1,6
+1406,2025-05-09,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1407,2025-05-09,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1408,2025-05-09,MYJNIA                   WOJKOWICE    PL G3356,-5,expenses,1,3
+1409,2025-05-09,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1410,2025-05-09,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-83.8,expenses,1,1
+1411,2025-05-09,DINO PIEK.SLASKIE 3 K.   PIEKARY SLASKPL G3356,-30.58,expenses,1,1
+1412,2025-05-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-19.56,expenses,1,1
+1413,2025-05-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1414,2025-05-07,ZABKA ZC007 K.1          BYTOM        PL G3356,-15.96,expenses,1,1
+1415,2025-05-07,ZABKA ZC007 K.1          BYTOM        PL G3356,-15.96,expenses,1,1
+1416,2025-05-06,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-99.35,expenses,1,3
+1417,2025-05-06,LIDL 2218                Bytom        PL G3356,-114.82,expenses,1,1
+1418,2025-05-06,LIDL 2218                Bytom        PL G3356,-29.59,expenses,1,1
+1419,2025-05-06,MARKET OBI 006           BYTOM        PL G3356,-103.97,expenses,1,9
+1420,2025-05-05,S4S PROMOTION GROUP SP   ORZECH       PL G3356,-72,expenses,1,2
+1421,2025-05-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-8.03,expenses,1,1
+1422,2025-05-05,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-7.21,expenses,1,1
+1423,2025-05-05,ZABKA Z4089 K.1          PIEKARY SLASKPL G3356,-32.98,expenses,1,1
+1424,2025-05-04,ZABKA ZC007 K.1          BYTOM        PL G3356,-44.26,expenses,1,1
+1425,2025-05-04,ZABKA Z6382 K.1          BEDZIN       PL G3356,-28.59,expenses,1,1
+1426,2025-05-02,Pawilon Ogolnospozywc    Bytom        PL G3356,-20.83,expenses,1,1
+1427,2025-05-02,LIDL 2218                Bytom        PL G3356,-46.9,expenses,1,1
+1428,2025-05-02,LIDL 2218                Bytom        PL G3356,-26.07,expenses,1,1
+1429,2025-05-02,LIDL GRODZIECKA          Czeladz      PL G3356,-94.43,expenses,1,1
+1430,2025-05-02,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-104.91,expenses,1,3
+1431,2025-05-02,DOZ APTEKA DBAM O ZDRO   BYTOM        PL G3356,-46.73,expenses,1,7
+1432,2025-05-02,ZABKA ZC007 K.1          BYTOM        PL G3356,-23.2,expenses,1,1
+1433,2025-05-02,ZABKA ZC007 K.2          BYTOM        PL G3356,-3.99,expenses,1,1
+1434,2025-05-01,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-85.41,expenses,1,3
+1435,2025-05-01,PUNKT SEZONOWY PLAZA M   Bedzin       PL G3356,-32,expenses,1,2
+1436,2025-05-01,BRENNA WYZWOLENIA/JUR    Brenna       PL G3356,-10,expenses,1,2
+1437,2025-05-01,ZABKA ZC233 K.1          BEDZIN       PL G3356,-14.6,expenses,1,1
+1438,2025-04-30,DUZY BEN SP. Z O.O.      BEDZIN       PL G3356,-6.99,expenses,1,1
+1439,2025-04-30,Spotify P3658557F1       Stockholm    SE,-23.99,expenses,1,2
+1440,2025-04-30,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-53.37,expenses,1,1
+1441,2025-04-30,APTEKA GRODZIECKA        BEDZIN       PL G3356,-7.58,expenses,1,7
+1442,2025-04-29,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-41.44,expenses,1,1
+1443,2025-04-29,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-25.75,expenses,1,1
+1444,2025-04-28,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-117.12,expenses,1,3
+1445,2025-04-28,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-20.5,expenses,1,1
+1446,2025-04-26,pakietyoksystem.pl       Warszawa     PL,-90,expenses,1,2
+1447,2025-04-26,Google Play Apps         Dublin       IE G3356,-17.99,expenses,1,2
+1448,2025-04-26,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-59.98,expenses,1,1
+1449,2025-04-25,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-23.3,expenses,1,1
+1450,2025-04-25,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-14.33,expenses,1,1
+1451,2025-04-24,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-15.02,expenses,1,1
+1452,2025-04-23,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-25.46,expenses,1,1
+1453,2025-04-22,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-17.18,expenses,1,1
+1454,2025-04-20,ZABKA ZC233 K.1          BEDZIN       PL G3356,-32.79,expenses,1,1
+1455,2025-04-18,EDYTA GIREK RYNKIEWICZ   PORAJ        PL G3356,-49,expenses,1,4
+1456,2025-04-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-17.17,expenses,1,1
+1457,2025-04-18,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-22.61,expenses,1,1
+1458,2025-04-18,RATA KAPITAŁOWA KOMFORT,-101.68,expenses,1,5
+1459,2025-04-18,KOMFORT  RATA ODSETKOWA,-4.77,expenses,1,5
+1460,2025-04-17,Allegro                  Poznan       PL,-51.48,expenses,1,8
+1461,2025-04-16,MPAY-Jasna 1/lok.421-    Warszawa     PL,-13,expenses,1,2
+1462,2025-04-16,Allegro                  Poznan       PL,-38.78,expenses,1,8
+1463,2025-04-15,botland.com.pl           Kepno        PL,-266.29,expenses,1,8
+1464,2025-04-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+1465,2025-04-10,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-23.45,expenses,1,1
+1466,2025-04-10,STACJA KONTROLI          BEDZIN       PL G3356,-161,expenses,1,3
+1467,2025-04-09,SPŁATA-0101865644 PAN STASIAK ADRIAN,2887.48,expenses,1,6
+1468,2025-04-09,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-63.19,expenses,1,1
+1469,2025-04-08,LIDL GRODZIECKA          Czeladz      PL G3356,-48.69,expenses,1,1
+1470,2025-04-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1471,2025-04-07,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-26.82,expenses,1,1
+1472,2025-04-07,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-17.54,expenses,1,1
+1473,2025-04-06,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-119.62,expenses,1,3
+1474,2025-04-06,BUFET                    KATOWICE     PL G3356,-4,expenses,1,1
+1475,2025-04-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-86.99,expenses,1,1
+1476,2025-04-04,UBISOFT                  PARIS        FR,-52.88,expenses,1,2
+1477,2025-08-25,APTEKA                   PIEKARY SLASKPL G3356,-64.38,expenses,1,7
+1478,2025-08-25,Apteka Zdrowit           Piekary SlaskPL G3356,-65.96,expenses,1,7
+1479,2025-08-25,PIEKARNIA CIASTKARNI 0   Wojkowice    PL G3356,-17.8,expenses,1,1
+1480,2025-08-25,MYJNIA                   WOJKOWICE    PL G3356,-5,expenses,1,3
+1481,2025-08-25,MYJNIA                   WOJKOWICE    PL G3356,-5,expenses,1,3
+1482,2025-08-25,MYJNIA                   WOJKOWICE    PL G3356,-5,expenses,1,3
+1483,2025-08-25,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-25.36,expenses,1,1
+1484,2025-08-24,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-88.96,expenses,1,3
+1485,2025-08-24,ZABKA ZC070 K.1          BEDZIN       PL G3356,-26,expenses,1,1
+1486,2025-08-23,KARCZMA WIEJSKA IZBA     STARE OLESNO PL G3356,-39,expenses,1,2
+1487,2025-08-23,DINO BAKOW  K.1          BAKOW        PL G3356,-75.53,expenses,1,1
+1488,2025-08-22,WASBRUK SP. Z O.O. - S   Piekary SlaskPL G3356,-81,expenses,1,3
+1489,2025-08-22,STACJA PALIW NR 7384     Tworog       PL G3356,-19.37,expenses,1,3
+1490,2025-08-22,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-24.52,expenses,1,1
+1491,2025-08-22,ZABKA ZD090 K.2          PIEKARY SLASKPL G3356,-6.99,expenses,1,1
+1492,2025-08-21,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-37.2,expenses,1,1
+1493,2025-08-20,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-24.77,expenses,1,1
+1494,2025-08-20,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-92.95,expenses,1,1
+1495,2025-08-20,APTEKA GRODZIECKA        BEDZIN       PL G3356,-65.98,expenses,1,7
+1496,2025-08-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-29.51,expenses,1,1
+1497,2025-08-19,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-26.97,expenses,1,1
+1498,2025-08-18,CENTRUM MED. WIDUCHOW    KATOWICE     PL G3356,-350,expenses,1,7
+1499,2025-08-18,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-81.19,expenses,1,3
+1500,2025-08-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-39.48,expenses,1,1
+1501,2025-08-18,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-10.69,expenses,1,1
+1502,2025-08-18,JMP S.A. BIEDRONKA 112   CZELADZ      PL G3356,-15.37,expenses,1,1
+1503,2025-08-18,ZABKA Z5735 K.1          ZABRZE       PL G3356,-8,expenses,1,1
+1504,2025-08-18,APTEKA GRODZIECKA        BEDZIN       PL G3356,-17.19,expenses,1,7
+1505,2025-08-16,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL,-158.53,expenses,1,1
+1506,2025-08-15,Policja mandat karny     Bedzin       PL G3356,-300,expenses,1,4
+1507,2025-08-15,MYJNIA                   SIEWIERZ     PL G3356,-2,expenses,1,3
+1508,2025-08-15,MYJNIA                   SIEWIERZ     PL G3356,-2,expenses,1,3
+1509,2025-08-14,JMP S.A. BIEDRONKA 504   BEDZIN       PL G3356,-29.15,expenses,1,1
+1510,2025-08-13,TGTG d2z2d1wgyzjg0       Copenhagen S DK G3356,-12.99,expenses,1,2
+1511,2025-08-13,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-18.67,expenses,1,1
+1512,2025-08-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+1513,2025-08-11,STACJA PALIW CHORZOW     CHORZOW      PL G3356,-106.28,expenses,1,3
+1514,2025-08-11,LIDL GRODZIECKA          Czeladz      PL G3356,-131.86,expenses,1,1
+1515,2025-08-11,ZABKA ZC007 K.1          BYTOM        PL G3356,-19.98,expenses,1,1
+1516,2025-08-10,ZABKA ZC070 K.2          BEDZIN       PL G3356,-7.59,expenses,1,1
+1517,2025-08-10,FHU STASKO               LAZY         PL G3356,-9.1,expenses,1,1
+1518,2025-08-10,ZABKA ZB198 K.1          BEDZIN       PL G3356,-6.8,expenses,1,1
+1519,2025-08-09,PPHU  STALMET          Poraj        PL G3356,-20,expenses,1,9
+1520,2025-08-09,Dodatek do P*RF6030M14   primevideo.plLU,-20,expenses,1,2
+1521,2025-08-09,PEPCO 110153 PORAJ 1     PORAJ        PL G3356,-32,expenses,1,4
+1522,2025-08-09,JMP S.A. BIEDRONKA 283   PORAJ        PL G3356,-37.44,expenses,1,1
+1523,2025-08-09,ZABKA Z9358 K.2          PORAJ        PL G3356,-6.99,expenses,1,1
+1524,2025-08-09,ZABKA Z9358 K.1          PORAJ        PL G3356,-8.49,expenses,1,1
+1525,2025-08-08,SPŁATA-0101865644 PAN STASIAK ADRIAN,3000,expenses,1,6
+1526,2025-08-08,JMP S.A. BIEDRONKA 720   KOZIEGLOWY   PL G3356,-143.13,expenses,1,1
+1527,2025-08-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-18.98,expenses,1,1
+1528,2025-08-08,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-11.73,expenses,1,1
+1529,2025-08-07,PIEKARNIA CIASTKARNI 0   Wojkowice    PL G3356,-9.6,expenses,1,1
+1530,2025-08-07,A444 Wojkowice           Wojkowice    PL G3356,-21.98,expenses,1,3
+1531,2025-08-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1532,2025-08-07,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-30.64,expenses,1,1
+1533,2025-09-01,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-12.96,expenses,1,1
+1534,2025-09-01,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-36.09,expenses,1,1
+1535,2025-08-30,CIRCLE K ZAWIERCIE       ZAWIERCIE    PL G3356,-68.99,expenses,1,3
+1536,2025-08-30,Spotify P3A0D27833       Stockholm    SE,-23.99,expenses,1,2
+1537,2025-08-30,BP-KOLIBER JET WASH 18   ZAWIERCIE    PL G3356,-2,expenses,1,4
+1538,2025-08-30,BP-KOLIBER JET WASH 18   ZAWIERCIE    PL G3356,-8,expenses,1,4
+1539,2025-08-30,M GROUP                  ZAWIERCIE    PL G3356,-84,expenses,1,2
+1540,2025-08-29,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-12.12,expenses,1,1
+1541,2025-08-28,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-35.9,expenses,1,1
+1542,2025-08-27,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-33.35,expenses,1,1
+1543,2025-08-26,LIDL GRODZIECKA          Czeladz      PL G3356,-134.79,expenses,1,1
+1544,2025-08-26,pakietyoksystem.pl       Warszawa     PL,-90,expenses,1,2
+1545,2025-08-26,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-27.51,expenses,1,1
+1546,2025-09-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1547,2025-09-05,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-70,expenses,1,3
+1548,2025-09-05,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-36.94,expenses,1,1
+1549,2025-09-05,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-29.26,expenses,1,1
+1550,2025-09-05,DINO PIEK.SLASKIE 3 K.   PIEKARY SLASKPL G3356,-27.15,expenses,1,1
+1551,2025-09-05,ZABKA Z5735 K.1          ZABRZE       PL G3356,-17.58,expenses,1,1
+1552,2025-09-05,APTEKA GRODZIECKA        BEDZIN       PL G3356,-7.58,expenses,1,7
+1553,2025-09-04,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-100.19,expenses,1,3
+1554,2025-09-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-28.85,expenses,1,1
+1555,2025-09-03,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-2.65,expenses,1,3
+1556,2025-09-03,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-36.74,expenses,1,1
+1557,2025-09-02,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-23.76,expenses,1,1
+1558,2025-09-10,Dodatek do Prime Video   primevideo.plLU,20,expenses,1,2
+1559,2025-09-10,SPŁATA-0101865644 PAN STASIAK ADRIAN,4644.24,expenses,1,6
+1560,2025-09-09,MARLENA LABEDZKA 13826   Wojkowice    PL G3356,-50,expenses,1,4
+1561,2025-09-09,Dodatek do P*Z83RI3OF4   primevideo.plLU,-20,expenses,1,2
+1562,2025-09-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-11.47,expenses,1,1
+1563,2025-09-08,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-15.32,expenses,1,1
+1564,2025-09-08,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-21.71,expenses,1,1
+1565,2025-09-14,PhotoAiD S.A             Bialystok    PL G3356,-20,expenses,1,2
+1566,2025-09-14,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-33.05,expenses,1,1
+1567,2025-09-14,Sklep ABC                Ruda Slaska  PL G3356,-40.3,expenses,1,1
+1568,2025-09-13,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-22.54,expenses,1,1
+1569,2025-09-12,AMIC POLSKA sp. z o.o.   BYTOM        PL G3356,-53.54,expenses,1,3
+1570,2025-09-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+1571,2025-09-12,ZABKA Z5735 K.1          ZABRZE       PL G3356,-26.98,expenses,1,1
+1572,2025-09-11,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-36.96,expenses,1,1
+1573,2025-09-11,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-41.76,expenses,1,1
+1574,2025-09-10,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-100.26,expenses,1,3
+1575,2025-09-10,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-24.71,expenses,1,1
+1576,2025-09-10,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-36.69,expenses,1,1
+1577,2025-09-17,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-35.99,expenses,1,1
+1578,2025-09-15,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-82.07,expenses,1,3
+1579,2025-09-15,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-45.3,expenses,1,1
+1580,2025-09-15,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-42.31,expenses,1,1
+1581,2025-09-28,DOM SLASKI KAROL WAREC   KARPACZ      PL G3356,-20,expenses,1,2
+1582,2025-09-28,DOM SLASKI KAROL WAREC   KARPACZ      PL G3356,-16,expenses,1,2
+1583,2025-09-28,SHELL                    Strzegom     PL G3356,-15.98,expenses,1,3
+1584,2025-09-27,DOM SLASKI KAROL WAREC   KARPACZ      PL G3356,-36,expenses,1,2
+1585,2025-09-27,DOM SLASKI KAROL WAREC   KARPACZ      PL G3356,-54,expenses,1,2
+1586,2025-09-27,STRZECHA AKADEMICKA      KARPACZ      PL G3356,-57,expenses,1,2
+1587,2025-09-26,Stacja Paliw Kowary      Kowary       PL G3356,-76.66,expenses,1,2
+1588,2025-09-26,ORLEN STACJA NR 4380     Wysoka       PL G3356,-110.06,expenses,1,2
+1589,2025-09-26,ORLEN STACJA NR 4380     Wysoka       PL G3356,-7.39,expenses,1,2
+1590,2025-09-26,pakietyoksystem.pl       Warszawa     PL,-90,expenses,1,2
+1591,2025-09-26,JMP S.A. BIEDRONKA 207   KARPACZ      PL G3356,-93.69,expenses,1,2
+1592,2025-09-26,ZABKA Z3788 K.2          BIELSKO-BIALAPL G3356,-18.69,expenses,1,2
+1593,2025-09-25,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-40.14,expenses,1,1
+1594,2025-09-24,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-54.43,expenses,1,1
+1595,2025-09-24,ZABKA ZC070 K.1          BEDZIN       PL G3356,-19.99,expenses,1,1
+1596,2025-09-23,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-49.31,expenses,1,1
+1597,2025-09-22,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-103.22,expenses,1,3
+1598,2025-09-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-115.02,expenses,1,1
+1599,2025-09-22,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-17.5,expenses,1,1
+1600,2025-09-21,EURO SKLEP               BEDZIN       PL G3356,-48.55,expenses,1,1
+1601,2025-09-20,LIDL GRODZIECKA          Czeladz      PL G3356,-60.76,expenses,1,1
+1602,2025-09-19,JMP S.A. BIEDRONKA 407   BYTOM        PL G3356,-19.97,expenses,1,1
+1603,2025-09-19,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-29.96,expenses,1,1
+1604,2025-09-18,LIDL 2218                Bytom        PL G3356,-29.7,expenses,1,1
+1605,2025-09-18,A444 Wojkowice           Wojkowice    PL G3356,-85.57,expenses,1,3
+1606,2025-09-18,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-21.51,expenses,1,1
+1607,2025-10-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1608,2025-10-07,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-51.55,expenses,1,1
+1609,2025-10-06,JMP S.A. BIEDRONKA 357   CZELADZ      PL G3356,-5.28,expenses,1,1
+1610,2025-10-06,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-16.06,expenses,1,1
+1611,2025-10-05,CENTRUM AKTYWNOSC76490   Orzech       PL G3356,-55,expenses,1,2
+1612,2025-10-05,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-100.01,expenses,1,3
+1613,2025-10-04,PEPCO 110299 CZELADZ 1   CZELADZ      PL G3356,-60,expenses,1,10
+1614,2025-10-04,BP-METRO 184 TAAS        CZELADZ      PL G3356,-106.01,expenses,1,3
+1615,2025-10-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-118.51,expenses,1,1
+1616,2025-10-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-14.54,expenses,1,1
+1617,2025-10-03,A395 Bytom               Bytom        PL G3356,-68.95,expenses,1,4
+1618,2025-10-03,PEPCO 110884 BYTOM       BYTOM        PL G3356,-25,expenses,1,10
+1619,2025-10-03,CYBERMACHINA M.GOMOLA    KATOWICE     PL G3356,-48,expenses,1,2
+1620,2025-10-02,Odzywki Katowice - KF    Katowice     PL G3356,-55.5,expenses,1,7
+1621,2025-10-02,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-37.14,expenses,1,1
+1622,2025-09-30,LIDL GRODZIECKA          Czeladz      PL G3356,-32.63,expenses,1,1
+1623,2025-09-30,Spotify P3B0BF97C4       Stockholm    SE,-23.99,expenses,1,2
+1624,2025-09-30,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-10.37,expenses,1,1
+1625,2025-09-30,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-33.15,expenses,1,1
+1626,2025-09-29,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-16.5,expenses,1,1
+1627,2025-09-29,LIDL 2218                Bytom        PL G3356,-10.49,expenses,1,1
+1628,2025-09-29,NORTON *AP1640394721     NORTON.COM/CCCZ,-334.99,expenses,1,8
+1629,2025-09-29,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-69.94,expenses,1,1
+1630,2025-09-28,BP-LABEDZ 236 TAAS       GLIWICE      PL G3356,-101.94,expenses,1,3
+1631,2025-10-13,LIDL GRODZIECKA          Czeladz      PL G3356,-48.05,expenses,1,1
+1632,2025-10-13,ZABKA ZE285 K.1          ZABRZE       PL G3356,-3.2,expenses,1,1
+1633,2025-10-13,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-97.46,expenses,1,3
+1634,2025-10-13,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-30.61,expenses,1,1
+1635,2025-10-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+1636,2025-10-12,ZABKA ZC070 K.1          BEDZIN       PL G3356,-28.9,expenses,1,1
+1637,2025-10-11,BP-METRO 184 TAAS        CZELADZ      PL G3356,-14.98,expenses,1,3
+1638,2025-10-11,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-110.68,expenses,1,1
+1639,2025-10-09,SPŁATA-0101865644 PAN STASIAK ADRIAN,2744.38,expenses,1,6
+1640,2025-10-09,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-39.22,expenses,1,1
+1641,2025-10-08,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-84.63,expenses,1,3
+1642,2025-10-20,A444 Wojkowice           Wojkowice    PL G3356,-7.99,expenses,1,3
+1643,2025-10-20,3319 WOJKOWICESOBIESKI   WOJKOWICE SLAPL G3356,-13,expenses,1,1
+1644,2025-10-20,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-33.25,expenses,1,1
+1645,2025-10-20,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-17.97,expenses,1,1
+1646,2025-10-19,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-91.73,expenses,1,3
+1647,2025-10-19,ZABKA ZC233 K.1          BEDZIN       PL G3356,-36.56,expenses,1,1
+1648,2025-10-19,Lidl dekuje za nakup     Bohumin      CZ G3356,-61.59,expenses,1,1
+1649,2025-10-19,Lidl dekuje za nakup     Bohumin      CZ G3356,-106.18,expenses,1,1
+1650,2025-10-19,Lidl dekuje za nakup     Bohumin      CZ G3356,-48.63,expenses,1,1
+1651,2025-10-18,Czeska Hospoda   42798   Katowice     PL G3356,-10,expenses,1,2
+1652,2025-10-18,Czeska Hospoda   42798   Katowice     PL G3356,-10,expenses,1,2
+1653,2025-10-18,Czeska Hospoda   42798   Katowice     PL G3356,-10,expenses,1,2
+1654,2025-10-18,A444 Wojkowice           Wojkowice    PL G3356,-17.9,expenses,1,3
+1655,2025-10-18,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-51.02,expenses,1,1
+1656,2025-10-17,LIDL KOSCIUSZKI          Chorzow      PL G3356,-17.03,expenses,1,1
+1657,2025-10-17,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-25.48,expenses,1,1
+1658,2025-10-16,ALKOLAB                  Katowice     PL G3356,-124.99,expenses,1,2
+1659,2025-10-16,EURO SKLEP               BEDZIN       PL G3356,-8.68,expenses,1,1
+1660,2025-10-15,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-35.53,expenses,1,1
+1661,2025-10-15,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-35.16,expenses,1,1
+1662,2025-10-14,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-20.45,expenses,1,1
+1663,2025-10-14,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-129.21,expenses,1,1
+1664,2025-10-14,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-35.16,expenses,1,1
+1665,2025-10-26,pakietyoksystem.pl       Warszawa     PL,-90,expenses,1,2
+1666,2025-10-24,LIDL GRODZIECKA          Czeladz      PL G3356,-35.04,expenses,1,1
+1667,2025-10-24,PEPCO 110299 CZELADZ 1   CZELADZ      PL G3356,-8,expenses,1,10
+1668,2025-10-24,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-37.03,expenses,1,1
+1669,2025-10-23,Stacja Paliw MOYA 284    Piekary SlaskPL G3356,-97.6,expenses,1,3
+1670,2025-10-23,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-4.6,expenses,1,1
+1671,2025-10-22,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-30.54,expenses,1,1
+1672,2025-10-22,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-30.54,expenses,1,1
+1673,2025-10-22,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-29.35,expenses,1,1
+1674,2025-10-22,ZABKA Z6382 K.1          BEDZIN       PL G3356,-11.98,expenses,1,1
+1675,2025-11-04,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-169.68,expenses,1,3
+1676,2025-11-04,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-30.2,expenses,1,1
+1677,2025-11-04,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-27.92,expenses,1,1
+1678,2025-11-03,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-25.15,expenses,1,1
+1679,2025-11-03,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-40.44,expenses,1,1
+1680,2025-11-02,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-18.2,expenses,1,1
+1681,2025-11-02,ZABKA Z6382 K.1          BEDZIN       PL G3356,-26,expenses,1,1
+1682,2025-10-31,Czeska Hospoda   42798   Katowice     PL G3356,-22,expenses,1,2
+1683,2025-10-31,Czeska Hospoda   42798   Katowice     PL G3356,-22,expenses,1,2
+1684,2025-10-31,Czeska Hospoda   42798   Katowice     PL G3356,-24,expenses,1,2
+1685,2025-10-31,Czeska Hospoda   42798   Katowice     PL G3356,-22,expenses,1,2
+1686,2025-10-31,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-24.35,expenses,1,1
+1687,2025-10-31,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-10.98,expenses,1,1
+1688,2025-10-31,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-19.36,expenses,1,1
+1689,2025-10-31,ZABKA Z6382 K.2          BEDZIN       PL G3356,-9.69,expenses,1,1
+1690,2025-10-31,BILETOMAT ZTM 500001     BEDZIN       PL G3356,-7,expenses,1,4
+1691,2025-10-31,BILETOMAT ZTM 500001     BEDZIN       PL G3356,-7,expenses,1,4
+1692,2025-10-30,Spotify P3BF585CD8       Stockholm    SE,-23.99,expenses,1,2
+1693,2025-10-30,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-4.95,expenses,1,1
+1694,2025-10-30,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-10.1,expenses,1,1
+1695,2025-10-30,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-18.77,expenses,1,1
+1696,2025-10-29,CARREFOUR CHORZOW        CHORZOW      PL G3356,-11.56,expenses,1,1
+1697,2025-10-28,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-29.83,expenses,1,1
+1698,2025-10-28,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-21.28,expenses,1,1
+1699,2025-10-27,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-28.55,expenses,1,1
+1700,2025-10-27,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-36.73,expenses,1,1
+1701,2025-11-11,BP-JESION 127 TAAS       ZABRZE       PL G3356,-115.48,expenses,1,3
+1702,2025-11-11,Penny Duk. Hrdinu 814    Ceska KamenicCZ G3356,-212.12,expenses,1,2
+1703,2025-11-11,CS EUROOIL 816 Rumbur    Rumburk      CZ G3356,-136.98,expenses,1,2
+1704,2025-11-10,PARKING PRO SRO          ODOLENA VODA CZ G3356,-18.8,expenses,1,2
+1705,2025-11-09,Lidl dekuje za nakup     Decin        CZ G3356,-28.1,expenses,1,2
+1706,2025-11-08,Lidl dekuje za nakup     Decin        CZ G3356,-159.92,expenses,1,2
+1707,2025-11-07,SPŁATA-0101865644 PAN STASIAK ADRIAN,3485.77,expenses,1,6
+1708,2025-11-07,PIEKARNIA CIASTKARNI 0   Wojkowice    PL G3356,-9.9,expenses,1,1
+1709,2025-11-07,SHELL                    Legnickie PolPL G3356,-74.3,expenses,1,2
+1710,2025-11-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1711,2025-11-07,STACJA PALIW BYTOM       BYTOM        PL G3356,-39.04,expenses,1,3
+1712,2025-11-07,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-30.99,expenses,1,1
+1713,2025-11-07,KANTOR WYMIANY WALUT     BYTOM        PL G3356,-251.44,expenses,1,2
+1714,2025-11-07,KANTOR WYMIANY WALUT     BYTOM        PL G3356,-255.6,expenses,1,2
+1715,2025-11-07,PROWIZJA OD TRANS. GOTÓW,-25.14,expenses,1,4
+1716,2025-11-07,PROWIZJA OD TRANS. GOTÓW,-25.56,expenses,1,4
+1717,2025-11-06,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-5.6,expenses,1,1
+1718,2025-11-06,MYJNIA                   WOJKOWICE    PL G3356,-5,expenses,1,3
+1719,2025-11-06,MYJNIA                   WOJKOWICE    PL G3356,-5,expenses,1,3
+1720,2025-11-06,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1721,2025-11-06,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1722,2025-11-06,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-34.24,expenses,1,1
+1723,2025-11-06,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-196.5,expenses,1,1
+1724,2025-11-06,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-31.16,expenses,1,1
+1725,2025-11-06,PIEKARNIA CIASTKARNI 0   Wojkowice    PL G3356,-29.8,expenses,1,1
+1726,2025-11-06,MYJNIA                   WOJKOWICE    PL G3356,-5,expenses,1,3
+1727,2025-11-06,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1728,2025-11-05,Star Kebab Wojkowice     Wojkowice    PL G3356,-28,expenses,1,1
+1729,2025-11-05,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-20.7,expenses,1,1
+1730,2025-11-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-19.56,expenses,1,1
+1731,2025-11-04,ZABKA ZC070 K.1          BEDZIN       PL G3356,-19.99,expenses,1,1
+1732,2025-11-19,ROSSMANN 01              Wojkowice    PL G3356,-19.99,expenses,1,7
+1733,2025-11-19,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-24.29,expenses,1,1
+1734,2025-11-19,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-22.74,expenses,1,1
+1735,2025-11-19,APTEKA GRODZIECKA        BEDZIN       PL G3356,-8.59,expenses,1,7
+1736,2025-11-19,INTEREST,-2.15,expenses,1,1
+1737,2025-11-18,LIDL GRODZIECKA          Czeladz      PL G3356,-37.91,expenses,1,1
+1738,2025-11-18,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-35.06,expenses,1,1
+1739,2025-11-17,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-30.67,expenses,1,1
+1740,2025-11-17,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-23.81,expenses,1,1
+1741,2025-11-14,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-23.76,expenses,1,1
+1742,2025-11-14,DINO PIEKARY SLASKIE K   PIEKARY SLASKPL G3356,-106.47,expenses,1,1
+1743,2025-11-13,A444 Wojkowice           Wojkowice    PL G3356,-40.4,expenses,1,3
+1744,2025-11-12,RTVEUROAGD POLISA        WARSZAWA     PL,-49,expenses,1,8
+1745,2025-11-30,Spotify P3CEF0F8D8       Stockholm    SE,-23.99,expenses,1,2
+1746,2025-11-30,GOOGLE *Google Play Ap   DUBLIN 2     IE G3356,-14.99,expenses,1,2
+1747,2025-11-30,ZABKA ZC233 K.1          BEDZIN       PL G3356,-16.2,expenses,1,1
+1748,2025-11-29,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-97.73,expenses,1,3
+1749,2025-11-29,A334 Czeladz             Czeladz      PL G3356,-34.2,expenses,1,1
+1750,2025-11-29,GOOGLE *Google Play Ap   DUBLIN       IE G3356,-1.99,expenses,1,2
+1751,2025-11-28,ZABKA ZF122 K.1          BEDZIN       PL G3356,-38.5,expenses,1,1
+1752,2025-11-27,PIEKARNIA CIASTKARNI 0   Wojkowice    PL G3356,-174.71,expenses,1,1
+1753,2025-11-27,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-4.89,expenses,1,1
+1754,2025-11-26,medicoversport.pl/paki   Warszawa     PL,-90,expenses,1,7
+1755,2025-11-26,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-31.18,expenses,1,1
+1756,2025-11-26,ZABKA ZF122 K.1          BEDZIN       PL G3356,-32.99,expenses,1,1
+1757,2025-11-25,Star Kebab Wojkowice     Wojkowice    PL G3356,-57,expenses,1,1
+1758,2025-11-24,SKL.WIELOBRANZ MISIEK    BEDZIN       PL G3356,-15.7,expenses,1,1
+1759,2025-11-24,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-24.72,expenses,1,1
+1760,2025-11-23,ZIARENKO BOGUSLAW ZW 0   Bedzin       PL G3356,-25.35,expenses,1,1
+1761,2025-11-22,BRICOMARCHE MALOREON S   Wojkowice    PL G3356,-45.98,expenses,1,9
+1762,2025-11-22,PIEKARNIA CIASTKARNI 0   Wojkowice    PL G3356,-13.2,expenses,1,1
+1763,2025-11-22,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-152.51,expenses,1,3
+1764,2025-11-22,A444 Wojkowice           Wojkowice    PL G3356,-38.24,expenses,1,3
+1765,2025-11-22,MYJNIA                   WOJKOWICE    PL G3356,-2,expenses,1,3
+1766,2025-11-22,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-23.66,expenses,1,1
+1767,2025-11-21,PIEKARNIA CIASTKARNI 0   Czeladz      PL G3356,-17,expenses,1,1
+1768,2025-11-21,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-2.93,expenses,1,1
+1769,2025-11-21,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-29.44,expenses,1,1
+1770,2025-11-20,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-17.3,expenses,1,1
+1771,2025-11-20,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-34.42,expenses,1,1
+1772,2025-12-10,SPŁATA-0101865644 PAN STASIAK ADRIAN,3803.88,expenses,1,6
+1773,2025-12-09,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-176.36,expenses,1,3
+1774,2025-12-09,ME M07                   Wojkowice    PL G3356,-279,expenses,1,4
+1775,2025-12-09,BRICOMARCHE MALOREON S   Wojkowice    PL G3356,-14.99,expenses,1,9
+1776,2025-12-09,A444 Wojkowice           Wojkowice    PL G3356,-9.95,expenses,1,3
+1777,2025-12-08,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-15.13,expenses,1,1
+1778,2025-12-07,FUNHOUSE KATOWICE47977   Katowice     PL G3356,-17,expenses,1,2
+1779,2025-12-07,FUNHOUSE KATOWICE47977   Katowice     PL G3356,-17,expenses,1,2
+1780,2025-12-07,FUNHOUSE KATOWICE47977   Katowice     PL G3356,-34,expenses,1,2
+1781,2025-12-07,RTVEUROAGD POLISA        WARSZAWA     PL,-39.99,expenses,1,8
+1782,2025-12-06,AUTO EKO GAZ Sp.J.       Czeladz      PL G3356,-102.41,expenses,1,3
+1783,2025-12-06,JMP S.A. BIEDRONKA 599   CZESTOCHOWA  PL G3356,-441.3,expenses,1,1
+1784,2025-12-05,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-58.25,expenses,1,1
+1785,2025-12-05,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-35.84,expenses,1,1
+1786,2025-12-05,APTEKA GRODZIECKA        BEDZIN       PL G3356,-24.01,expenses,1,7
+1787,2025-12-04,JMP S.A. BIEDRONKA 154   BEDZIN       PL G3356,-35.81,expenses,1,1
+1788,2025-12-03,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-30.01,expenses,1,1
+1789,2025-12-02,JMP S.A. BIEDRONKA 737   WOJKOWICE    PL G3356,-20.04,expenses,1,1
+1790,2025-12-01,A444 Wojkowice           Wojkowice    PL G3356,-81.02,expenses,1,3
